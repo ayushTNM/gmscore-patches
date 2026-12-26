@@ -292,6 +292,18 @@ final class Changes {
         return huawei;
     }
 
+    /** The one difference without the launcher icon: the category of the Settings alias is gone. */
+    static List<String> withoutIcon(List<String> full) {
+        String alias = "    + start manifest/application/activity-alias ";
+        List<String> found = full.stream().filter(line -> line.startsWith(alias) && line.contains("=s:org.microg.gms.ui.SettingsActivity ")).toList();
+        AuditFailure.require(found.size() == 1, "changes/icon", "no single Settings alias");
+        String category = "manifest/application/activity-alias/intent-filter/category";
+        var hidden = new ArrayList<>(full);
+        hidden.addAll(full.indexOf(found.get(0)) + 1, List.of(
+                "    - start " + category + " 0/0/0 android:name#1010003=s:android.intent.category.LAUNCHER", "    - end " + category));
+        return hidden;
+    }
+
     static void check(List<String> reviewed, List<String> actual) {
         if (reviewed.equals(actual)) return;
         int at = 0;

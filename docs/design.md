@@ -26,11 +26,12 @@ instructions of every method that gets edited. A mismatch stops the run without 
 ## Names
 
 Android doesn't allow two apps with the same package or provider authority, so everything microG owns moves from
-`com.google` and `org.microg` to `app.revanced`: package `app.revanced.android.gms`, account type `app.revanced`,
-authorities, permissions and processes. The Morphe apps already expect that name. Names of apps microG merely talks to
+`com.google` and `org.microg` to `app.morphe`: package `app.morphe.android.gms`, account type `app.morphe`,
+authorities, permissions and processes. Morphe Patches 2.8.0 and later expect that name. The option **Package name**
+changes it to `app.revanced` for older ones ([ADR 0013](adr/0013-choice-of-name.md)). Names of apps microG merely talks to
 stay the same. [`inventory/routing.md`](../inventory/routing.md) decides this per use.
 
-Service actions keep their original name and eleven get an extra `app.revanced` one, because Morphe rewrites the actions
+Service actions keep their original name and eleven get an extra `app.morphe` one, because Morphe rewrites the actions
 in the client apps.
 
 ## Which apps are trusted
@@ -40,7 +41,7 @@ passes when both are true:
 
 1. It is signed with the same key as microG (`PackageManager.checkSignatures`).
 2. Its manifest names `com.google.android.youtube` or `com.google.android.apps.youtube.music` in
-   `app.revanced.android.gms.SPOOFED_PACKAGE_NAME`, as Morphe's own patch does.
+   `app.morphe.android.gms.SPOOFED_PACKAGE_NAME`, as Morphe's own patch does.
 
 The original signing certificates that Google expects are constants in microG, never taken from the client.
 [ADR 0009](adr/0009-same-key-clients.md) explains why the manifest entry alone isn't enough.
@@ -95,7 +96,7 @@ No patch puts code or styles in Google's page, because people type their passwor
 A client registers with Google under its patched name, which Google doesn't know. For trusted clients
 `RegisterRequest` sends the original package name and certificate instead, while microG's own database keeps the
 patched name. An incoming message for `com.google.android.youtube` is matched back to the installed app and delivered
-with the `app.revanced` action. Push needs no account, so it works without the accounts patch.
+with the `app.morphe` action. Push needs no account, so it works without the accounts patch.
 
 A client caches its token. After a switch from another microG it can hold a token that this one never issued, and then
 it doesn't register until it renews the token. In the YouTube version we read that happens after 7 days or after an app

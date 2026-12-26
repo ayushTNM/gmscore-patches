@@ -14,9 +14,10 @@ YouTube Music, and both apps register for push notifications. Please
 
 | Patch | What it does |
 |---|---|
-| **microG companion** | On by default, and needed for the Morphe apps. Gives microG its own package name, connects it to the Morphe apps, handles push notifications and adds support for recent Android versions. |
+| **microG companion** | On by default, and needed for the Morphe apps. Gives microG its own package name, connects it to the Morphe apps, handles push notifications and adds support for recent Android versions. Its option **Package name** has to match your YouTube, see [below](#which-package-name). |
 | **Accounts in YouTube and YouTube Music** | On by default. Lets the two apps use the accounts in microG. Without it they can't sign in. Does nothing if **microG companion** is off. |
 | **Sign-in page theme** | On by default. Gives the sign-in screen the look of the rest of microG, with dark mode, and shows Google's blue pattern behind the status bar. If dark mode doesn't work well on Google's page on your phone, turn on its option **Ask Google for its dark page**. |
+| **Hide icon from launcher** | Off by default. Removes microG's icon from the home screen and the app list. Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music. |
 | **Huawei sign-in** | Off by default. For Huawei phones on which Google refuses the sign-in, see [below](#huawei). |
 
 ## What you need
@@ -47,6 +48,22 @@ compare the SHA-256 yourself.
 3. Pick the official microG APK file and patch it. Don't choose an app that is already installed.
 4. Install the result, open it and add your Google account under **Accounts**.
 5. Open Morphe YouTube or YouTube Music and choose the account.
+
+### Which package name
+
+YouTube and YouTube Music look for microG under one exact name. Set the option **Package name** of **microG companion** to
+the one your apps use:
+
+| Your YouTube and YouTube Music | Package name |
+|---|---|
+| Patched with Morphe Patches 2.8.0 or later | `app.morphe`, the default |
+| Patched with Morphe Patches 2.7.0 or older | `app.revanced` |
+
+Coming from 1.0.0-beta.2 or older? That one is `app.revanced`. The new name installs as a separate app: patch YouTube and
+YouTube Music again, add your account in the new microG and then uninstall the old one.
+
+Morphe YouTube warns that this microG isn't signed with Morphe's own key. That is expected, because you signed it
+yourself. Choose to ignore the warning, not to uninstall.
 
 ### Huawei
 

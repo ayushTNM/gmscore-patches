@@ -11,10 +11,10 @@ import org.w3c.dom.Document
 import org.w3c.dom.Element
 import java.io.Closeable
 
-internal const val SETTINGS_ADD_ACCOUNT = "app.revanced.android.gms.settings.ADD_ACCOUNT"
+internal val SETTINGS_ADD_ACCOUNT get() = "${Namespace.PACKAGE}.settings.ADD_ACCOUNT"
 
 /** Morphe clients bind the push service with this action. */
-internal const val PUSH_REGISTER = "app.revanced.android.c2dm.intent.REGISTER"
+internal val PUSH_REGISTER get() = "${Namespace.BASE}.android.c2dm.intent.REGISTER"
 
 /** The exported name of the login screen for clients. The code admits it only with a ticket; the screen itself stays private. */
 internal const val CLIENT_LOGIN = "org.microg.gms.auth.login.ClientLoginActivity"
@@ -28,7 +28,7 @@ private class ServiceFilter(
     vararg suffixes: String,
     val exported: String? = null,
 ) {
-    val aliases = frozenMap(suffixes.map { "com.google.android.$it" to "app.revanced.android.$it" })
+    val aliases by PerVersion { frozenMap(suffixes.map { "com.google.android.$it" to "${Namespace.BASE}.android.$it" }) }
 }
 
 // Null preserves the existing SDK 29 export default. DummyService reports API_DISABLED, not support.
@@ -429,7 +429,7 @@ private fun checkGuards(
 private fun serviceFilters(manifest: Document): Map<ServiceFilter, Element> {
     val services = manifest.elementsAt(componentPath("service"))
     val actions = manifest.allElements().filter { it.tagName == "action" }.mapNotNull { it.attributeOrNull(NAME) }
-    if (actions.any { it.startsWith("app.revanced.") }) throw failure(STAGE, "row-value", 1, 0)
+    if (actions.any { it.startsWith("${Namespace.BASE}.") }) throw failure(STAGE, "row-value", 1, 0)
     return SERVICE_FILTERS.associateWith { spec ->
         val service = services.singleOrNull { it.attributeOrNull(NAME) == spec.owner }
         val filter = service?.childElements()?.singleOrNull()

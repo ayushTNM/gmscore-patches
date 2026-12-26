@@ -3,7 +3,7 @@
 #   tools/audit actions APK
 #   tools/audit changes INPUT OUTPUT
 #   tools/audit types INPUT OUTPUT
-#   tools/audit verify INPUT OUTPUT CHANGES MODE [base|full|huawei]
+#   tools/audit verify INPUT OUTPUT CHANGES MODE [base|full|extras|revanced|alone]
 #   tools/audit selftest INPUT OUTPUT CHANGES
 set -euo pipefail
 umask 077
@@ -12,7 +12,7 @@ t=audit
 desktop_sha256=7d6a28a58bd772f80646f6c4aa3bf5fae7836ded0702705750a5bd5d6144b583
 
 usage() {
-  echo "usage: tools/$t actions APK | changes INPUT OUTPUT | types INPUT OUTPUT | verify INPUT OUTPUT CHANGES MODE [base|full|huawei] | selftest INPUT OUTPUT CHANGES" >&2
+  echo "usage: tools/$t actions APK | changes INPUT OUTPUT | types INPUT OUTPUT | verify INPUT OUTPUT CHANGES MODE [base|full|extras|revanced|alone] | selftest INPUT OUTPUT CHANGES" >&2
   exit 2
 }
 

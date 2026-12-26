@@ -147,7 +147,7 @@ private fun receiveAction() = assemble(3) {
     +text(0, "com.google.android.c2dm.intent.RECEIVE")
     jump("end") { BuilderInstruction10t(Opcode.GOTO, it) }
     label("trusted")
-    +text(0, "app.revanced.android.c2dm.intent.RECEIVE")
+    +text(0, "app.morphe.android.c2dm.intent.RECEIVE")
     label("end")
     +BuilderInstruction11x(Opcode.RETURN_OBJECT, 0)
 }

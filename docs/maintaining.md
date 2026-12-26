@@ -28,7 +28,7 @@ tools/check /new/directory         # before a release
 
 Run it once for each supported microG version, with `APK` set to that file. It works on the version it finds there.
 
-Both build the bundle, patch the APK six times through the real bundle loader and compare each result with the reviewed
+Both build the bundle, patch the APK seven times through the real bundle loader and compare each result with the reviewed
 changes. The full run adds the unit tests, the format check and the audit's self test. `GRADLE_ARGS` passes extra
 arguments to Gradle, such as `--offline`. The bundle, the APKs and the logs end up in the directory.
 
@@ -36,9 +36,10 @@ arguments to Gradle, such as `--offline`. The bundle, the APKs and the logs end 
 |---|---|
 | `base` | the companion and the sign-in theme |
 | `full` | `base` and the accounts patch: what users get by default |
-| `huawei` | `full` and Huawei sign-in |
+| `extras` | `full` and the patches that are off by default: Huawei sign-in and Hide icon from launcher |
 | `login` | `full` with the option Ask Google for its dark page |
 | `plain` | `full` without the sign-in theme |
+| `revanced` | `full` with the package name `app.revanced`. Expects `changes.txt` with that name in it |
 | `alone` | the sign-in theme and Huawei sign-in without the companion. The accounts patch is selected too, and has to skip itself |
 
 What each part catches:
@@ -61,7 +62,8 @@ git diff inventory
 
 Read that diff line by line and commit it with the code. It is the review: `verify` only proves that the APK has the
 changes in this file, not that they are right. The `base` expectation is derived from the same file, because the two
-outputs differ in one method body (`AuthManager.accountClient`). `huawei` is derived too: it adds two manifest entries. Do the same with `tools/audit types` and
+outputs differ in one method body (`AuthManager.accountClient`). `extras` is derived too: it adds two
+manifest entries and removes one. Do the same with `tools/audit types` and
 `types.txt`.
 
 `login.diff` and `plain.diff` hold what those two selections change on top of `changes.txt`. Make them again whenever
@@ -105,10 +107,15 @@ compares `sites.json` with the APK.
 
 ## Release
 
-1. Set the version in `gradle.properties` and `Pins.java`, and run the full check for every microG version.
-2. Take `patches.mpp` from one of those runs. Two builds of the same code differ, because the manifest holds the build
-   time, so patch and audit the other microG versions with that same file.
-3. Test it on a phone.
-4. Publish it as `patches-<version>.mpp` in a GitHub release with the tag `v<version>`.
-5. Point `patches-bundle.json` on `main` to that file. Do this last: Morphe Manager reads it and offers the download to
-   everyone who added this repository. A source with "Pre-release patches" on reads the file on `dev` instead.
+[CONTRIBUTING.md](../CONTRIBUTING.md) describes the branches and the titles of pull requests. Never set a version or edit
+`CHANGELOG.md` or `patches-bundle.json` by hand: the Release workflow does that from the commit messages.
+
+1. Merge the pull requests into `dev` with a squash. The Check workflow then runs `tools/check` for every microG version.
+2. Start the Release workflow on `dev`: `gh workflow run release.yml --ref dev`. It publishes `v<version>-dev.<n>`, which
+   Morphe Manager offers to sources with "Pre-release patches" on.
+3. Test that pre-release on a phone.
+4. Merge the open pull request from `dev` to `main` with a merge commit. The Release workflow publishes `v<version>` for
+   everyone and merges `main` back into `dev`.
+
+GitHub builds the released file again, so it isn't the same file as the one you tested. Only the version and the build
+time in its manifest should differ.

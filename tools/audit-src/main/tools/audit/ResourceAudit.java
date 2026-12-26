@@ -31,7 +31,6 @@ final class ResourceAudit {
     /** string/package_id. */
     private static final long PACKAGE_ID = 0x7f12027aL;
     static final String PACKAGE = "com.google.android.gms";
-    static final String TARGET_PACKAGE = "app.revanced.android.gms";
     private static final String VENDOR_GOOGLE = "com.google";
     private static final String VENDOR_MICROG = "org.microg";
 
@@ -51,14 +50,14 @@ final class ResourceAudit {
         byte[] after = out.entries.get(TABLE).data();
         ArscTable tin = ArscTable.read(before);
         ArscTable tout = ArscTable.read(after);
-        String target = profile == PatchProfile.ALONE ? PACKAGE : TARGET_PACKAGE;
+        String target = profile == PatchProfile.ALONE ? PACKAGE : profile.base() + ".android.gms";
         compareTables(tin, tout, target, report);
         crossCheck(before, tin);
         crossCheck(after, tout);
         // Without the companion microG keeps its own names, and the list shows every change of the manifest.
         if (profile == PatchProfile.ALONE) return;
         BinaryXml manifest = BinaryXml.read(MANIFEST, out.entries.get(MANIFEST).data());
-        guards(manifest, report);
+        guards(manifest, profile.base(), report);
         ownedIdentities(manifest, report);
     }
 
@@ -76,7 +75,7 @@ final class ResourceAudit {
         // The global value pool keeps every input string at its index and gains exactly one appended string,
         // the package_id target (ruling resources-4).
         int pool = in.values.strings.size();
-        AuditFailure.require(!in.values.strings.contains(TARGET_PACKAGE), c, "input value pool already holds " + TARGET_PACKAGE);
+        AuditFailure.require(target.equals(PACKAGE) || !in.values.strings.contains(target), c, "input value pool already holds " + target);
         List<String> strings = new ArrayList<>(in.values.strings);
         if (!target.equals(PACKAGE)) strings.add(target);
         AuditFailure.require(out.values.strings.equals(strings), c, "value string pool is not the input's " + pool
@@ -179,7 +178,7 @@ final class ResourceAudit {
     }
 
     /** Every permission in this app's own namespace that a component or request names is declared here. */
-    static void guards(BinaryXml manifest, Consumer<String> report) {
+    static void guards(BinaryXml manifest, String base, Consumer<String> report) {
         String c = "resources/guard";
         Set<String> declared = new HashSet<>();
         for (BinaryXml.Node node : manifest.nodes) {
@@ -194,7 +193,7 @@ final class ResourceAudit {
                 if ((!guard && !request) || a.string() == null) continue;
                 String value = a.string();
                 AuditFailure.require(!value.startsWith(VENDOR_GOOGLE) && !value.startsWith(VENDOR_MICROG), c, node.path() + " keeps " + value);
-                if (!value.startsWith("app.revanced")) continue;
+                if (!value.startsWith(base)) continue;
                 AuditFailure.require(declared.contains(value), c, node.path() + " " + a.name() + " " + value + " resolves to no declaration");
                 owned++;
             }

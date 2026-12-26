@@ -1,7 +1,13 @@
 package tools.phase1;
 
+import java.io.IOException;
+import java.io.Reader;
+import java.io.UncheckedIOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
+import java.util.Properties;
 
 /** The pinned input, signer and bundle metadata that every phase1 mode checks against. */
 final class Pins {
@@ -38,6 +44,11 @@ final class Pins {
             "For Huawei phones on which Google refuses the sign-in. Uses the sign-in settings of microG's own "
                     + "Huawei version, which leave the device registration and the device name out of sign-in requests.";
 
+    static final String ICON_NAME = "Hide icon from launcher";
+    static final String ICON_DESCRIPTION =
+            "Removes the icon of microG from the home screen and the app list. "
+                    + "Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music.";
+
     static final String THEME_NAME = "Sign-in page theme";
     static final String THEME_DESCRIPTION =
             "Gives the sign-in screen the look of the rest of microG, with dark mode, and lets the bars around Google's page "
@@ -48,6 +59,15 @@ final class Pins {
     static final String OPTION_DESCRIPTION =
             "Only for phones on which dark mode doesn't work well on the sign-in page. Google then sends its own dark page, "
                     + "instead of the phone darkening the light one.";
+
+    static final String MORPHE = "app.morphe";
+    static final String REVANCED = "app.revanced";
+    static final String NAME_KEY = "companionName";
+    static final String NAME_TITLE = "Package name";
+    static final String NAME_DESCRIPTION =
+            "The name under which YouTube and YouTube Music look for microG. Morphe Patches 2.8.0 and later use app.morphe. "
+                    + "Choose app.revanced only for apps patched with Morphe Patches 2.7.0 or older.";
+    static final Map<String, String> NAME_VALUES = Map.of("Morphe (app.morphe)", MORPHE, "ReVanced (app.revanced)", REVANCED);
 
     /** The number of unnamed dependencies of the companion: companion, isolateCode, validateResources, validateInput. */
     static final int DEPENDENCY_DEPTH = 4;
@@ -62,7 +82,7 @@ final class Pins {
             "manifest-version", "1.0",
             "name", "microG Patches",
             "description", "Use the official microG Services with Morphe YouTube and YouTube Music. Unofficial, not made by microG or Morphe.",
-            "version", "1.0.0-beta.2",
+            "version", version(),
             "source", "https://github.com/ayushTNM/gmscore-patches",
             "author", "ayushTNM",
             "contact", "https://github.com/ayushTNM/gmscore-patches/issues",
@@ -71,6 +91,17 @@ final class Pins {
             "patcher-version", PATCHER_VERSION);
 
     static final String TIMESTAMP = "timestamp";
+
+    /** The version in gradle.properties, which the release workflow sets. tools/phase1 runs in the project root. */
+    private static String version() {
+        Properties properties = new Properties();
+        try (Reader reader = Files.newBufferedReader(Path.of("gradle.properties"))) {
+            properties.load(reader);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+        return properties.getProperty("version");
+    }
 
     /** Entries of the bundle that are not classes. */
     static final List<String> BUNDLE_RESOURCES =

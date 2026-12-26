@@ -12,7 +12,7 @@
 @@ -294,27 +294,6 @@
  entry res/H_.xml changed
      - start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:com.google.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
-     + start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:app.revanced.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
+     + start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:app.morphe.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
 -entry res/_B.xml changed
 -    - map textAppearance 1010034
 -    - map background 10100d4
@@ -36,17 +36,17 @@
 -    + start RelativeLayout/LinearLayout/RelativeLayout/Button 1/0/6 android:id#10100d0=t01:7f09022c android:layout_width#10100f4=t10:fffffffe android:layout_height#10100f5=t10:fffffffe android:layout_alignParentRight#101018d=t12:ffffffff android:layout_alignParentEnd#10103bc=t12:ffffffff style#0=t02:7f04034d
  entry res/fx.xml changed
      - start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:com.google android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
-     + start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:app.revanced android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
+     + start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:app.morphe android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
 @@ -899,9 +878,6 @@
      - 0: const-string v0 string "com.google"
-     + 0: const-string v0 string "app.revanced"
+     + 0: const-string v0 string "app.morphe"
  class Lorg/microg/gms/auth/login/LoginActivity$1; classes5.dex -> classes7.dex
 -  lambda$onPageFinished$0$org-microg-gms-auth-login-LoginActivity$1()V
 -    + 5: iget-object v0 v2 Lorg/microg/gms/auth/login/LoginActivity$1;->this$0:Lorg/microg/gms/auth/login/LoginActivity;
 -    + 6: invoke-static {v0} Lorg/microg/gms/auth/login/LoginActivity;->frameSoon(Lorg/microg/gms/auth/login/LoginActivity;)V
    shouldOverrideUrlLoading(Landroid/webkit/WebView;Ljava/lang/String;)Z
      - 24: const-string v0 string "com.google.android.gms"
-     + 24: const-string v0 string "app.revanced.android.gms"
+     + 24: const-string v0 string "app.morphe.android.gms"
 @@ -911,26 +887,11 @@
    onResponse(Lorg/microg/gms/auth/AuthResponse;)V
      - 28: invoke-static {v4,v0,v1,v2} Lorg/chromium/net/ProxyChangeListener$$ExternalSyntheticApiModelOutline0;->m(Landroid/accounts/AccountManager;Landroid/accounts/Account;Ljava/lang/String;I)Z
@@ -175,7 +175,7 @@
 -    + 3: invoke-static {v2} Lorg/microg/gms/auth/login/LoginActivity;->frameSoon(Lorg/microg/gms/auth/login/LoginActivity;)V
    loginTicket(Landroid/content/Context;I)Landroid/app/PendingIntent; added
      + 0: new-instance v0 Landroid/content/Intent;
-     + 1: const-string v1 string "app.revanced.android.gms.auth.login.TICKET"
+     + 1: const-string v1 string "app.morphe.android.gms.auth.login.TICKET"
 @@ -1225,119 +1091,6 @@
      - debug 10 @? line 187
      - debug 10 @? line 189

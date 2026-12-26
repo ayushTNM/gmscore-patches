@@ -13,6 +13,7 @@ import io.github.ayushtnm.microg.core.MANIFEST
 import io.github.ayushtnm.microg.core.StandardInput
 import io.github.ayushtnm.microg.core.addHuaweiDefaults
 import io.github.ayushtnm.microg.core.elementsAt
+import io.github.ayushtnm.microg.core.hideLauncherIcon
 import io.github.ayushtnm.microg.core.readDocument
 import io.github.ayushtnm.microg.core.validateInput
 import io.github.ayushtnm.microg.core.validateResources
@@ -48,7 +49,7 @@ class EntryTest {
                 patch {
                     finalize {
                         val manifest = readDocument(MANIFEST)
-                        val renamed = if (others.isEmpty()) "com.google.android.gms" else "app.revanced.android.gms"
+                        val renamed = if (others.isEmpty()) "com.google.android.gms" else "app.morphe.android.gms"
                         assertEquals(renamed, manifest.documentElement.getAttribute("package"))
                         val added = manifest.elementsAt("manifest/application/meta-data").takeLast(2)
                         assertEquals(
@@ -62,6 +63,25 @@ class EntryTest {
                     }
                 }
             StandardInput.run(probe, huaweiSignIn, *others.toTypedArray()).forEach { assertNull(it.exception) }
+        }
+    }
+
+    @Test
+    fun `hiding the icon takes away only the launcher category, with and without the companion`() {
+        for (others in listOf(emptyList(), listOf(microgCompanion))) {
+            // An unnamed patch runs first, so its finalize runs last.
+            val probe =
+                patch {
+                    finalize {
+                        val manifest = readDocument(MANIFEST)
+                        val alias = manifest.elementsAt("manifest/application/activity-alias").single { it.getAttribute("android:name") == "org.microg.gms.ui.SettingsActivity" }
+                        assertEquals("org.microg.gms.ui.MainSettingsActivity", alias.getAttribute("android:targetActivity"))
+                        val categories = manifest.elementsAt("manifest/application/activity-alias/intent-filter/category").map { it.getAttribute("android:name") }
+                        assertTrue("android.intent.category.LAUNCHER" !in categories)
+                        assertTrue(runCatching { hideLauncherIcon(manifest) }.exceptionOrNull() is IllegalArgumentException)
+                    }
+                }
+            StandardInput.run(probe, hideIcon, *others.toTypedArray()).forEach { assertNull(it.exception) }
         }
     }
 
@@ -84,7 +104,7 @@ class EntryTest {
     }
 
     @Test
-    fun `users see four choices, one with an option`() {
+    fun `users see five choices, two with an option`() {
         assertEquals("microG companion", microgCompanion.name)
         assertEquals("Accounts in YouTube and YouTube Music", accounts.name)
         for (architecture in ApkArchitecture.entries) {
@@ -95,15 +115,17 @@ class EntryTest {
         }
         assertEquals("Huawei sign-in", huaweiSignIn.name)
         assertEquals("Sign-in page theme", signInTheme.name)
-        val extras = listOf(huaweiSignIn, signInTheme)
+        assertEquals("Hide icon from launcher", hideIcon.name)
+        val extras = listOf(huaweiSignIn, hideIcon, signInTheme)
         assertEquals(false, signInTheme.options[DARK_PAGE].default)
         for (patch in extras + accounts) {
             assertEquals(PatchAvailability.UNAVAILABLE, patch.availability!!.resolve(InstallerType.MOUNT, ApkArchitecture.entries.first()))
             assertEquals(setOf<Patch>(validateInput), patch.dependencies)
         }
         for (patch in extras + microgCompanion + accounts) {
-            assertEquals(patch != huaweiSignIn, patch.default)
-            assertEquals(if (patch == signInTheme) setOf(DARK_PAGE) else emptySet(), patch.options.keys)
+            assertEquals(patch != huaweiSignIn && patch != hideIcon, patch.default)
+            val option = mapOf<Patch, Set<String>>(signInTheme to setOf(DARK_PAGE), microgCompanion to setOf("companionName"))
+            assertEquals(option[patch].orEmpty(), patch.options.keys)
             assertEquals(
                 listOf(
                     Compatibility(

@@ -32,13 +32,13 @@ final class Pins {
                     "updateGroupsWithAccount(Landroid/accounts/Account;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
                     "insn/141/from/21",
                     "com.google.android.gms",
-                    "app.revanced.android.gms");
+                    "app.morphe.android.gms");
 
     /** Values of `launch`. */
     static final List<String> LAUNCH = List.of("reachable", "unreachable", "unknown");
 
     /** The one namespace base. */
-    static final String BASE = "app.revanced";
+    static final String BASE = "app.morphe";
 
     /** Target application ID. */
     static final String PACKAGE = BASE + ".android.gms";

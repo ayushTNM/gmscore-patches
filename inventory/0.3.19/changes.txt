@@ -1,92 +1,92 @@
 entry AndroidManifest.xml changed
     - start manifest 0/0/0 android:versionCode#101021b=t10:0f0bcea6 android:versionName#101021c=s:0.3.19.252432 android:compileSdkVersion#1010572=t10:00000023 android:compileSdkVersionCodename#1010573=s:15 package#0=s:com.google.android.gms platformBuildVersionCode#0=t10:00000023 platformBuildVersionName#0=t10:0000000f
     - start manifest/uses-sdk 0/0/0 android:minSdkVersion#101020c=t10:00000013 android:targetSdkVersion#1010270=t10:0000001d
-    + start manifest 0/0/0 android:versionCode#101021b=t10:0f0bcea6 android:versionName#101021c=s:0.3.19.252432 android:compileSdkVersion#1010572=t10:00000023 android:compileSdkVersionCodename#1010573=s:15 package#0=s:app.revanced.android.gms platformBuildVersionCode#0=t10:00000023 platformBuildVersionName#0=t10:0000000f
+    + start manifest 0/0/0 android:versionCode#101021b=t10:0f0bcea6 android:versionName#101021c=s:0.3.19.252432 android:compileSdkVersion#1010572=t10:00000023 android:compileSdkVersionCodename#1010573=s:15 package#0=s:app.morphe.android.gms platformBuildVersionCode#0=t10:00000023 platformBuildVersionName#0=t10:0000000f
     + start manifest/uses-sdk 0/0/0 android:minSdkVersion#101020c=t10:00000013 android:targetSdkVersion#1010270=t10:00000022
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120293 android:name#1010003=s:com.google.android.providers.gsf.permission.READ_GSERVICES android:protectionLevel#1010009=t11:00000000
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120293 android:name#1010003=s:app.revanced.android.providers.gsf.permission.READ_GSERVICES android:protectionLevel#1010009=t11:00000000
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120293 android:name#1010003=s:app.morphe.android.providers.gsf.permission.READ_GSERVICES android:protectionLevel#1010009=t11:00000000
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120286 android:name#1010003=s:com.google.android.c2dm.permission.RECEIVE android:protectionLevel#1010009=t11:00000000 android:permissionGroup#101000a=s:android.permission-group.NETWORK
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120286 android:name#1010003=s:app.revanced.android.c2dm.permission.RECEIVE android:protectionLevel#1010009=t11:00000000
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120286 android:name#1010003=s:app.morphe.android.c2dm.permission.RECEIVE android:protectionLevel#1010009=t11:00000000
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120287 android:name#1010003=s:com.google.android.c2dm.permission.SEND android:protectionLevel#1010009=t11:00000012 android:permissionGroup#101000a=s:android.permission-group.NETWORK
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120287 android:name#1010003=s:app.revanced.android.c2dm.permission.SEND android:protectionLevel#1010009=t11:00000012
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120287 android:name#1010003=s:app.morphe.android.c2dm.permission.SEND android:protectionLevel#1010009=t11:00000012
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120294 android:name#1010003=s:com.google.android.gtalkservice.permission.GTALK_SERVICE android:protectionLevel#1010009=t11:00000002 android:permissionGroup#101000a=s:android.permission-group.MESSAGES
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120294 android:name#1010003=s:app.revanced.android.gtalkservice.permission.GTALK_SERVICE android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120294 android:name#1010003=s:app.morphe.android.gtalkservice.permission.GTALK_SERVICE android:protectionLevel#1010009=t11:00000002
     - start manifest/permission-tree 0/0/0 android:icon#1010002=t01:7f08024a android:name#1010003=s:com.google.android.googleapps.permission.GOOGLE_AUTH
-    + start manifest/permission-tree 0/0/0 android:icon#1010002=t01:7f08024a android:name#1010003=s:app.revanced.android.googleapps.permission.GOOGLE_AUTH
+    + start manifest/permission-tree 0/0/0 android:icon#1010002=t01:7f08024a android:name#1010003=s:app.morphe.android.googleapps.permission.GOOGLE_AUTH
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f1202fd android:name#1010003=s:com.google.android.googleapps.permission.GOOGLE_AUTH.cp android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f1202fc
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f1202fd android:name#1010003=s:app.revanced.android.googleapps.permission.GOOGLE_AUTH.cp android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f1202fc
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f1202fd android:name#1010003=s:app.morphe.android.googleapps.permission.GOOGLE_AUTH.cp android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f1202fc
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120313 android:name#1010003=s:com.google.android.googleapps.permission.GOOGLE_AUTH.local android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120312
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120313 android:name#1010003=s:app.revanced.android.googleapps.permission.GOOGLE_AUTH.local android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120312
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120313 android:name#1010003=s:app.morphe.android.googleapps.permission.GOOGLE_AUTH.local android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120312
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120315 android:name#1010003=s:com.google.android.googleapps.permission.GOOGLE_AUTH.mail android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120314
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120315 android:name#1010003=s:app.revanced.android.googleapps.permission.GOOGLE_AUTH.mail android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120314
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120315 android:name#1010003=s:app.morphe.android.googleapps.permission.GOOGLE_AUTH.mail android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120314
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120331 android:name#1010003=s:com.google.android.googleapps.permission.GOOGLE_AUTH.writely android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120330
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120331 android:name#1010003=s:app.revanced.android.googleapps.permission.GOOGLE_AUTH.writely android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120330
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120331 android:name#1010003=s:app.morphe.android.googleapps.permission.GOOGLE_AUTH.writely android:protectionLevel#1010009=t11:00000001 android:description#1010020=t01:7f120330
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120281 android:name#1010003=s:com.google.android.gms.permission.ACTIVITY_RECOGNITION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120280
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120281 android:name#1010003=s:app.revanced.android.gms.permission.ACTIVITY_RECOGNITION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120280
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120281 android:name#1010003=s:app.morphe.android.gms.permission.ACTIVITY_RECOGNITION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120280
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120283 android:name#1010003=s:com.google.android.gms.permission.AD_ID android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120282
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120283 android:name#1010003=s:app.revanced.android.gms.permission.AD_ID android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120282
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120283 android:name#1010003=s:app.morphe.android.gms.permission.AD_ID android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120282
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120285 android:name#1010003=s:com.google.android.gms.permission.AD_ID_NOTIFICATION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120284
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120285 android:name#1010003=s:app.revanced.android.gms.permission.AD_ID_NOTIFICATION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120284
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120285 android:name#1010003=s:app.morphe.android.gms.permission.AD_ID_NOTIFICATION android:protectionLevel#1010009=t11:00000000 android:description#1010020=t01:7f120284
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.auth.api.phone.permission.SEND android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.auth.api.phone.permission.SEND android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.auth.api.phone.permission.SEND android:protectionLevel#1010009=t11:00000002
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120297 android:name#1010003=s:org.microg.gms.STATUS_BROADCAST android:protectionLevel#1010009=t11:00000000
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120297 android:name#1010003=s:app.revanced.gms.STATUS_BROADCAST android:protectionLevel#1010009=t11:00000000
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120297 android:name#1010003=s:app.morphe.gms.STATUS_BROADCAST android:protectionLevel#1010009=t11:00000000
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120292 android:name#1010003=s:org.microg.gms.EXTENDED_ACCESS android:protectionLevel#1010009=t11:00000001
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120292 android:name#1010003=s:app.revanced.gms.EXTENDED_ACCESS android:protectionLevel#1010009=t11:00000001
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120292 android:name#1010003=s:app.morphe.gms.EXTENDED_ACCESS android:protectionLevel#1010009=t11:00000001
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120296 android:name#1010003=s:org.microg.gms.PROVISION android:protectionLevel#1010009=t11:00000012 android:description#1010020=t01:7f120295
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120296 android:name#1010003=s:app.revanced.gms.PROVISION android:protectionLevel#1010009=t11:00000012 android:description#1010020=t01:7f120295
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120296 android:name#1010003=s:app.morphe.gms.PROVISION android:protectionLevel#1010009=t11:00000012 android:description#1010020=t01:7f120295
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f12028f android:name#1010003=s:com.google.android.gms.permission.CAR_SPEED android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:android.permission-group.LOCATION android:description#1010020=t01:7f12028e
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f12028f android:name#1010003=s:app.revanced.android.gms.permission.CAR_SPEED android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:android.permission-group.LOCATION android:description#1010020=t01:7f12028e
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f12028f android:name#1010003=s:app.morphe.android.gms.permission.CAR_SPEED android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:android.permission-group.LOCATION android:description#1010020=t01:7f12028e
     - start manifest/permission-group 0/0/0 android:label#1010001=t01:7f12028b android:name#1010003=s:com.google.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028a
-    + start manifest/permission-group 0/0/0 android:label#1010001=t01:7f12028b android:name#1010003=s:app.revanced.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028a
+    + start manifest/permission-group 0/0/0 android:label#1010001=t01:7f12028b android:name#1010003=s:app.morphe.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028a
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120289 android:name#1010003=s:com.google.android.gms.permission.CAR_FUEL android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:com.google.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120288
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120289 android:name#1010003=s:app.revanced.android.gms.permission.CAR_FUEL android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.revanced.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120288
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120289 android:name#1010003=s:app.morphe.android.gms.permission.CAR_FUEL android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.morphe.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120288
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f12028d android:name#1010003=s:com.google.android.gms.permission.CAR_MILEAGE android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:com.google.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028c
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f12028d android:name#1010003=s:app.revanced.android.gms.permission.CAR_MILEAGE android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.revanced.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028c
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f12028d android:name#1010003=s:app.morphe.android.gms.permission.CAR_MILEAGE android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.morphe.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f12028c
     - start manifest/permission 0/0/0 android:label#1010001=t01:7f120291 android:name#1010003=s:com.google.android.gms.permission.CAR_VENDOR_EXTENSION android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:com.google.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120290
-    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120291 android:name#1010003=s:app.revanced.android.gms.permission.CAR_VENDOR_EXTENSION android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.revanced.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120290
+    + start manifest/permission 0/0/0 android:label#1010001=t01:7f120291 android:name#1010003=s:app.morphe.android.gms.permission.CAR_VENDOR_EXTENSION android:protectionLevel#1010009=t11:00000001 android:permissionGroup#101000a=s:app.morphe.android.gms.permission.CAR_INFORMATION android:description#1010020=t01:7f120290
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.locationsharingreporter.periodic.STATUS_UPDATE android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.locationsharingreporter.periodic.STATUS_UPDATE android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.locationsharingreporter.periodic.STATUS_UPDATE android:protectionLevel#1010009=t11:00000002
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.locationsharingreporter.periodic.STATUS_UPDATE
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.locationsharingreporter.periodic.STATUS_UPDATE
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.locationsharingreporter.periodic.STATUS_UPDATE
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE android:protectionLevel#1010009=t11:00000002
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.c2dm.permission.RECEIVE
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.c2dm.permission.RECEIVE
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.c2dm.permission.RECEIVE
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.c2dm.permission.SEND
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.c2dm.permission.SEND
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.c2dm.permission.SEND
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gtalkservice.permission.GTALK_SERVICE
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gtalkservice.permission.GTALK_SERVICE
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gtalkservice.permission.GTALK_SERVICE
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.auth.api.phone.permission.SEND
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.auth.api.phone.permission.SEND
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.auth.api.phone.permission.SEND
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:org.microg.gms.STATUS_BROADCAST
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.gms.STATUS_BROADCAST
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.gms.STATUS_BROADCAST
     + start manifest/uses-permission 0/0/0 android:name#1010003=s:android.permission.FOREGROUND_SERVICE_SPECIAL_USE
     + end manifest/uses-permission
     + start manifest/uses-permission 0/0/0 android:name#1010003=s:android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
     + end manifest/uses-permission
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.permission.ACTIVITY_RECOGNITION
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.permission.ACTIVITY_RECOGNITION
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.permission.ACTIVITY_RECOGNITION
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:protectionLevel#1010009=t11:00000000
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:protectionLevel#1010009=t11:00000000
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:protectionLevel#1010009=t11:00000000
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.permission.READ_SETTINGS android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.permission.READ_SETTINGS android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.permission.READ_SETTINGS android:protectionLevel#1010009=t11:00000002
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.permission.WRITE_SETTINGS android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.permission.WRITE_SETTINGS android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.permission.WRITE_SETTINGS android:protectionLevel#1010009=t11:00000002
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.permission.AD_ID
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.permission.AD_ID
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.permission.AD_ID
     - start manifest/permission 0/0/0 android:name#1010003=s:com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION android:protectionLevel#1010009=t11:00000002
-    + start manifest/permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION android:protectionLevel#1010009=t11:00000002
+    + start manifest/permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION android:protectionLevel#1010009=t11:00000002
     - start manifest/uses-permission 0/0/0 android:name#1010003=s:com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.revanced.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    + start manifest/uses-permission 0/0/0 android:name#1010003=s:app.morphe.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
     - start manifest/application/library 0/0/0 android:name#1010003=s:com.google.android.gms
-    + start manifest/application/library 0/0/0 android:name#1010003=s:app.revanced.android.gms
+    + start manifest/application/library 0/0/0 android:name#1010003=s:app.morphe.android.gms
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.provision.ProvisionService android:permission#1010006=s:org.microg.gms.PROVISION android:exported#1010010=t12:ffffffff
-    + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.provision.ProvisionService android:permission#1010006=s:app.revanced.gms.PROVISION android:exported#1010010=t12:ffffffff
+    + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.provision.ProvisionService android:permission#1010006=s:app.morphe.gms.PROVISION android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.places.GeoDataService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.places.GeoDataService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.places.PlaceDetectionService
@@ -94,20 +94,20 @@ entry AndroidManifest.xml changed
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.wearable.location.WearableLocationService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.wearable.location.WearableLocationService android:exported#1010010=t12:ffffffff
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.gservices.GServicesProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gsf.gservices
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.gservices.GServicesProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gsf.gservices
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.gservices.GServicesProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gsf.gservices
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GoogleSettingsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.settings
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GoogleSettingsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.settings
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GoogleSettingsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.settings
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.feeds.SubscribedFeedsProvider android:readPermission#1010007=s:android.permission.SUBSCRIBED_FEEDS_READ android:writePermission#1010008=s:android.permission.SUBSCRIBED_FEEDS_WRITE android:exported#1010010=t12:ffffffff android:multiprocess#1010013=t12:00000000 android:authorities#1010018=s:subscribedfeeds
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.feeds.SubscribedFeedsProvider android:readPermission#1010007=s:android.permission.SUBSCRIBED_FEEDS_READ android:writePermission#1010008=s:android.permission.SUBSCRIBED_FEEDS_WRITE android:exported#1010010=t12:ffffffff android:multiprocess#1010013=t12:00000000 android:authorities#1010018=s:app.revanced.android.gsf.subscribedfeeds
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.feeds.SubscribedFeedsProvider android:readPermission#1010007=s:android.permission.SUBSCRIBED_FEEDS_READ android:writePermission#1010008=s:android.permission.SUBSCRIBED_FEEDS_WRITE android:exported#1010010=t12:ffffffff android:multiprocess#1010013=t12:00000000 android:authorities#1010018=s:app.morphe.android.gsf.subscribedfeeds
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GmsFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:com.google.android.gms.fileprovider android:grantUriPermissions#101001b=t12:ffffffff
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GmsFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.revanced.android.gms.fileprovider android:grantUriPermissions#101001b=t12:ffffffff
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.GmsFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.morphe.android.gms.fileprovider android:grantUriPermissions#101001b=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.checkin.CheckinService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.checkin.CheckinService android:exported#1010010=t12:ffffffff android:foregroundServiceType#1010599=t11:40000000
     - start manifest/application/receiver 0/0/0 android:name#1010003=s:org.microg.gms.checkin.TriggerReceiver
     + start manifest/application/receiver 0/0/0 android:name#1010003=s:org.microg.gms.checkin.TriggerReceiver android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.gcm.PushRegisterService android:process#1010011=s::persistent
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.gcm.PushRegisterService android:exported#1010010=t12:ffffffff android:process#1010011=s::persistent
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.c2dm.intent.REGISTER
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.c2dm.intent.REGISTER
     + end manifest/application/service/intent-filter/action
     - start manifest/application/receiver 0/0/0 android:name#1010003=s:org.microg.gms.gcm.PushRegisterReceiver android:process#1010011=s::persistent
     + start manifest/application/receiver 0/0/0 android:name#1010003=s:org.microg.gms.gcm.PushRegisterReceiver android:exported#1010010=t12:ffffffff android:process#1010011=s::persistent
@@ -132,7 +132,7 @@ entry AndroidManifest.xml changed
     + start manifest/application/activity-alias 0/0/0 android:name#1010003=s:org.microg.gms.auth.login.ClientLoginActivity android:exported#1010010=t12:ffffffff android:targetActivity#1010202=s:org.microg.gms.auth.login.LoginActivity
     + end manifest/application/activity-alias
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.auth.AccountContentProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.auth.accounts
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.auth.AccountContentProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.auth.accounts
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.auth.AccountContentProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.auth.accounts
     - start manifest/application/activity 0/0/0 android:name#1010003=s:org.microg.gms.auth.credentials.CredentialPickerActivity android:process#1010011=s::ui
     + start manifest/application/activity 0/0/0 android:name#1010003=s:org.microg.gms.auth.credentials.CredentialPickerActivity android:exported#1010010=t12:ffffffff android:process#1010011=s::ui
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.auth.credentials.CredentialsService
@@ -160,9 +160,9 @@ entry AndroidManifest.xml changed
     - start manifest/application/activity 0/0/0 android:theme#1010000=t01:7f130249 android:name#1010003=s:org.microg.gms.games.UpgradeActivity android:process#1010011=s::ui
     + start manifest/application/activity 0/0/0 android:theme#1010000=t01:7f130249 android:name#1010003=s:org.microg.gms.games.UpgradeActivity android:exported#1010010=t12:ffffffff android:process#1010011=s::ui
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.chimera.ServiceProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.chimera
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.chimera.ServiceProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.chimera
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.chimera.ServiceProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.chimera
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.fonts.FontsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.fonts
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.fonts.FontsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.fonts
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.fonts.FontsProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.fonts
     - start manifest/application/activity-alias 0/0/0 android:label#1010001=t01:7f12016e android:icon#1010002=t01:7f0f0001 android:name#1010003=s:org.microg.gms.ui.SettingsActivityLink android:process#1010011=s::ui android:taskAffinity#1010012=s:org.microg.gms.settings android:targetActivity#1010202=s:org.microg.gms.ui.MainSettingsActivity
     + start manifest/application/activity-alias 0/0/0 android:label#1010001=t01:7f12016e android:icon#1010002=t01:7f0f0001 android:name#1010003=s:org.microg.gms.ui.SettingsActivityLink android:exported#1010010=t12:ffffffff android:process#1010011=s::ui android:taskAffinity#1010012=s:org.microg.gms.settings android:targetActivity#1010202=s:org.microg.gms.ui.MainSettingsActivity
     - start manifest/application/activity-alias 0/0/0 android:label#1010001=t01:7f12016e android:icon#1010002=t01:7f0f0001 android:name#1010003=s:org.microg.gms.ui.SettingsActivity android:process#1010011=s::ui android:taskAffinity#1010012=s:org.microg.gms.settings android:targetActivity#1010202=s:org.microg.gms.ui.MainSettingsActivity android:roundIcon#101052c=t01:7f0f0001
@@ -170,7 +170,7 @@ entry AndroidManifest.xml changed
     - start manifest/application/activity 0/0/0 android:name#1010003=s:org.microg.gms.ui.LocationSettingsActivity android:process#1010011=s::ui android:taskAffinity#1010012=s:org.microg.gms.settings
     + start manifest/application/activity 0/0/0 android:name#1010003=s:org.microg.gms.ui.LocationSettingsActivity android:exported#1010010=t12:ffffffff android:process#1010011=s::ui android:taskAffinity#1010012=s:org.microg.gms.settings
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.phenotype.ConfigurationProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.phenotype
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.phenotype.ConfigurationProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.phenotype
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.phenotype.ConfigurationProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.phenotype
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.phenotype.PhenotypeService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.phenotype.PhenotypeService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.potokens.PoTokensService
@@ -213,7 +213,7 @@ entry AndroidManifest.xml changed
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.common.ClientTelemetryService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.common.GmsCommonService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.common.GmsCommonService android:exported#1010010=t12:ffffffff
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.common.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.common.service.START
     + end manifest/application/service/intent-filter/action
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.findmydevice.gcm.GcmReceiverService android:exported#1010010=t12:00000000 android:process#1010011=s::persistent
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.findmydevice.gcm.GcmReceiverService android:exported#1010010=t12:00000000 android:process#1010011=s::persistent android:foregroundServiceType#1010599=t11:40000000
@@ -223,22 +223,22 @@ entry AndroidManifest.xml changed
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.clearcut.BootCountService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.DummyService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.DummyService android:exported#1010010=t12:ffffffff
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.cast.firstparty.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.cast.firstparty.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.cast_mirroring.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.cast_mirroring.service.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.cast.remote_display.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.cast.remote_display.service.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.common.download.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.common.download.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.fonts.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.fonts.service.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.instantapps.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.instantapps.START
     + end manifest/application/service/intent-filter/action
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.mdd.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.mdd.service.START
     + end manifest/application/service/intent-filter/action
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.location.network.DatabaseExportFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:com.google.android.gms.microg.location.export android:grantUriPermissions#101001b=t12:ffffffff
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.location.network.DatabaseExportFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.revanced.android.gms.microg.location.export android:grantUriPermissions#101001b=t12:ffffffff
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.location.network.DatabaseExportFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.morphe.android.gms.microg.location.export android:grantUriPermissions#101001b=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.firebase.auth.FirebaseAuthService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.firebase.auth.FirebaseAuthService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.ads.AdRequestService
@@ -253,47 +253,47 @@ entry AndroidManifest.xml changed
     + start manifest/application/service 0/0/0 android:name#1010003=s:com.google.android.gms.cast.media.CastMediaRouteProviderService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.cast.CastDeviceControllerService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.cast.CastDeviceControllerService android:exported#1010010=t12:ffffffff
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE
     + end manifest/application/service/intent-filter/action
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.recaptcha.RecaptchaService android:process#1010011=s::ui
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.recaptcha.RecaptchaService android:exported#1010010=t12:ffffffff android:process#1010011=s::ui
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.safetynet.SafetyNetClientService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.safetynet.SafetyNetClientService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.droidguard.core.DroidGuardService android:enabled#101000e=t12:ffffffff android:exported#1010010=t12:ffffffff android:process#1010011=s:com.google.android.gms.unstable
-    + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.droidguard.core.DroidGuardService android:enabled#101000e=t12:ffffffff android:exported#1010010=t12:ffffffff android:process#1010011=s:app.revanced.unstable
+    + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.droidguard.core.DroidGuardService android:enabled#101000e=t12:ffffffff android:exported#1010010=t12:ffffffff android:process#1010011=s:app.morphe.unstable
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.identitycredentials.IdentityCredentialApiService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.identitycredentials.IdentityCredentialApiService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.gmscompliance.GmsDeviceComplianceService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.gmscompliance.GmsDeviceComplianceService android:exported#1010010=t12:ffffffff
-    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.revanced.android.gms.oss.licenses.service.START
+    + start manifest/application/service/intent-filter/action 0/0/0 android:name#1010003=s:app.morphe.android.gms.oss.licenses.service.START
     + end manifest/application/service/intent-filter/action
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.panorama.PanoramaService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.panorama.PanoramaService android:exported#1010010=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.pay.PayService
     + start manifest/application/service 0/0/0 android:name#1010003=s:org.microg.gms.pay.PayService android:exported#1010010=t12:ffffffff
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.profile.ProfileProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.microg.profile
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.profile.ProfileProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.microg.profile
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.profile.ProfileProvider android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.microg.profile
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.nearby.exposurenotification.ExposureFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:com.google.android.gms.microg.exposure.export android:grantUriPermissions#101001b=t12:ffffffff
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.nearby.exposurenotification.ExposureFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.revanced.android.gms.microg.exposure.export android:grantUriPermissions#101001b=t12:ffffffff
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.nearby.exposurenotification.ExposureFileProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.morphe.android.gms.microg.exposure.export android:grantUriPermissions#101001b=t12:ffffffff
     - start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.SettingsProvider android:readPermission#1010007=s:com.google.android.gms.permission.READ_SETTINGS android:writePermission#1010008=s:com.google.android.gms.permission.WRITE_SETTINGS android:exported#1010010=t12:ffffffff android:authorities#1010018=s:com.google.android.gms.microg.settings android:grantUriPermissions#101001b=t12:ffffffff
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.SettingsProvider android:readPermission#1010007=s:app.revanced.android.gms.permission.READ_SETTINGS android:writePermission#1010008=s:app.revanced.android.gms.permission.WRITE_SETTINGS android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.revanced.android.gms.microg.settings android:grantUriPermissions#101001b=t12:ffffffff
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:org.microg.gms.settings.SettingsProvider android:readPermission#1010007=s:app.morphe.android.gms.permission.READ_SETTINGS android:writePermission#1010008=s:app.morphe.android.gms.permission.WRITE_SETTINGS android:exported#1010010=t12:ffffffff android:authorities#1010018=s:app.morphe.android.gms.microg.settings android:grantUriPermissions#101001b=t12:ffffffff
     - start manifest/application/service 0/0/0 android:name#1010003=s:com.google.android.gms.nearby.exposurenotification.WakeUpService android:permission#1010006=s:com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:exported#1010010=t12:ffffffff
-    + start manifest/application/service 0/0/0 android:name#1010003=s:com.google.android.gms.nearby.exposurenotification.WakeUpService android:permission#1010006=s:app.revanced.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:exported#1010010=t12:ffffffff
+    + start manifest/application/service 0/0/0 android:name#1010003=s:com.google.android.gms.nearby.exposurenotification.WakeUpService android:permission#1010006=s:app.morphe.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK android:exported#1010010=t12:ffffffff
     - start manifest/application/provider 0/0/0 android:name#1010003=s:androidx.startup.InitializationProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:com.google.android.gms.androidx-startup
-    + start manifest/application/provider 0/0/0 android:name#1010003=s:androidx.startup.InitializationProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.revanced.android.gms.androidx-startup
+    + start manifest/application/provider 0/0/0 android:name#1010003=s:androidx.startup.InitializationProvider android:exported#1010010=t12:00000000 android:authorities#1010018=s:app.morphe.android.gms.androidx-startup
 entry assets/art-profile/baseline.prof added
 entry assets/dexopt/baseline.prof changed
 entry assets/dexopt/baseline.profm changed
 entry res/-3.xml changed
     - start sync-adapter 0/0/0 android:accountType#101028f=s:com.google android:contentAuthority#1010290=s:com.android.contacts android:userVisible#1010291=t12:00000000
-    + start sync-adapter 0/0/0 android:accountType#101028f=s:app.revanced android:contentAuthority#1010290=s:com.android.contacts android:userVisible#1010291=t12:00000000
+    + start sync-adapter 0/0/0 android:accountType#101028f=s:app.morphe android:contentAuthority#1010290=s:com.android.contacts android:userVisible#1010291=t12:00000000
 entry res/5M.xml changed
     + map action 101002d
     - start PreferenceScreen/PreferenceCategory/Preference/intent 0/0/0 android:targetPackage#1010021=s:com.google.android.gms android:targetClass#101002f=s:org.microg.gms.auth.login.LoginActivity
-    + start PreferenceScreen/PreferenceCategory/Preference/intent 0/0/0 android:targetPackage#1010021=s:app.revanced.android.gms android:action#101002d=s:app.revanced.android.gms.settings.ADD_ACCOUNT android:targetClass#101002f=s:org.microg.gms.auth.login.LoginActivity
+    + start PreferenceScreen/PreferenceCategory/Preference/intent 0/0/0 android:targetPackage#1010021=s:app.morphe.android.gms android:action#101002d=s:app.morphe.android.gms.settings.ADD_ACCOUNT android:targetClass#101002f=s:org.microg.gms.auth.login.LoginActivity
 entry res/H_.xml changed
     - start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:com.google.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
-    + start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:app.revanced.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
+    + start account-authenticator 0/0/0 android:label#1010001=t01:7f12004c android:icon#1010002=t01:7f0800b9 android:accountType#101028f=s:app.morphe.work android:smallIcon#101029e=t01:7f0800b9 android:customTokens#101033b=t12:ffffffff
 entry res/_B.xml changed
     - map textAppearance 1010034
     - map background 10100d4
@@ -317,90 +317,90 @@ entry res/_B.xml changed
     + start RelativeLayout/LinearLayout/RelativeLayout/Button 1/0/6 android:id#10100d0=t01:7f09022c android:layout_width#10100f4=t10:fffffffe android:layout_height#10100f5=t10:fffffffe android:layout_alignParentRight#101018d=t12:ffffffff android:layout_alignParentEnd#10103bc=t12:ffffffff style#0=t02:7f04034d
 entry res/fx.xml changed
     - start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:com.google android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
-    + start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:app.revanced android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
+    + start account-authenticator 0/0/0 android:label#1010001=t01:7f120170 android:icon#1010002=t01:7f080249 android:accountType#101028f=s:app.morphe android:smallIcon#101029e=t01:7f080248 android:accountPreferences#101029f=t01:7f15000c android:customTokens#101033b=t12:ffffffff
 entry resources.arsc changed
 dex classes7.dex version none -> 035
 class Lcom/google/android/gms/auth/AccountChangeEventsRequest; classes3.dex -> classes7.dex
   getAccount()Landroid/accounts/Account;
     - 7: const-string v2 string "com.google"
-    + 7: const-string v2 string "app.revanced"
+    + 7: const-string v2 string "app.morphe"
 class Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount; classes3.dex -> classes7.dex
   createDefault()Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
     - 2: const-string v2 string "com.google"
-    + 2: const-string v2 string "app.revanced"
+    + 2: const-string v2 string "app.morphe"
   getAccount()Landroid/accounts/Account;
     - 6: const-string v2 string "com.google"
-    + 6: const-string v2 string "app.revanced"
+    + 6: const-string v2 string "app.morphe"
 class Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder; classes3.dex -> classes7.dex
   setAccountName(Ljava/lang/String;)Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;
     - 1: const-string v1 string "com.google"
-    + 1: const-string v1 string "app.revanced"
+    + 1: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions; classes3.dex -> classes7.dex
   fromJson(Ljava/lang/String;)Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
     - 29: const-string v5 string "com.google"
-    + 29: const-string v5 string "app.revanced"
+    + 29: const-string v5 string "app.morphe"
 class Lcom/google/android/gms/auth/firstparty/dataservice/AccountRecoveryGuidanceRequest; classes3.dex -> classes7.dex
   <init>(Ljava/lang/String;)V
     - 5: const-string v1 string "com.google"
-    + 5: const-string v1 string "app.revanced"
+    + 5: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/auth/firstparty/dataservice/AccountRemovalRequest; classes3.dex -> classes7.dex
   <init>(Ljava/lang/String;)V
     - 5: const-string v1 string "com.google"
-    + 5: const-string v1 string "app.revanced"
+    + 5: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/chimera/DynamiteContextFactory; classes.dex -> classes7.dex
   createDynamiteContext(Ljava/lang/String;Landroid/content/Context;)Lcom/google/android/gms/chimera/container/DynamiteContext;
     - 36: const-string v8 string "com.google.android.gms"
-    + 36: const-string v8 string "app.revanced.android.gms"
+    + 36: const-string v8 string "app.morphe.android.gms"
 class Lcom/google/android/gms/common/GooglePlayServicesUtil; classes.dex -> classes7.dex
   getRemoteContext(Landroid/content/Context;)Landroid/content/Context;
     - 0: const-string v0 string "com.google.android.gms"
-    + 0: const-string v0 string "app.revanced.android.gms"
+    + 0: const-string v0 string "app.morphe.android.gms"
   getRemoteResources(Landroid/content/Context;)Landroid/content/res/Resources;
     - 2: const-string v0 string "com.google.android.gms"
-    + 2: const-string v0 string "app.revanced.android.gms"
+    + 2: const-string v0 string "app.morphe.android.gms"
 class Lcom/google/android/gms/common/api/GoogleApiClient$Builder; classes.dex -> classes7.dex
   setAccountName(Ljava/lang/String;)Lcom/google/android/gms/common/api/GoogleApiClient$Builder;
     - 1: const-string v1 string "com.google"
-    + 1: const-string v1 string "app.revanced"
+    + 1: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/common/internal/ClientSettings; classes.dex -> classes7.dex
   getAccountOrDefault()Landroid/accounts/Account;
     - 4: const-string v2 string "com.google"
-    + 4: const-string v2 string "app.revanced"
+    + 4: const-string v2 string "app.morphe"
 class Lcom/google/android/gms/family/v2/manage/fragment/FamilyDeleteFragment; classes3.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 26: const-string v1 string "com.google"
-    + 26: const-string v1 string "app.revanced"
+    + 26: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/fitness/service/FitnessStepRecorderKt; classes3.dex -> classes7.dex
   enforceActivityRecognitionPermission(Landroid/content/Context;Ljava/lang/String;)V
     - 9: const-string v0 string "com.google.android.gms.permission.ACTIVITY_RECOGNITION"
-    + 9: const-string v0 string "app.revanced.android.gms.permission.ACTIVITY_RECOGNITION"
+    + 9: const-string v0 string "app.morphe.android.gms.permission.ACTIVITY_RECOGNITION"
 class Lcom/google/android/gms/locationsharingreporter/service/LocationSharingReporterExtensionsKt; classes3.dex -> classes7.dex
   getLocationReportingStatus(Landroid/content/Context;)Lkotlin/Pair;
     - 38: const-string v3 string "com.google"
-    + 38: const-string v3 string "app.revanced"
+    + 38: const-string v3 string "app.morphe"
   validateGoogleAccount(Landroid/accounts/Account;)V
     - 3: const-string v0 string "com.google"
-    + 3: const-string v0 string "app.revanced"
+    + 3: const-string v0 string "app.morphe"
 class Lcom/google/android/gms/locationsharingreporter/service/settings/LocationSharingSettingsActivity; classes3.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 65: const-string v1 string "com.google"
-    + 65: const-string v1 string "app.revanced"
+    + 65: const-string v1 string "app.morphe"
 class Lcom/google/android/gms/maps/auth/ApiTokenServiceImpl; classes.dex -> classes7.dex
   requestApiToken(Landroid/os/Bundle;)Landroid/os/Bundle;
     - 50: const-string v3 string "com.google.android.gms"
-    + 50: const-string v3 string "app.revanced.android.gms"
+    + 50: const-string v3 string "app.morphe.android.gms"
 class Lcom/google/android/gms/semanticlocationhistory/ExtensionsKt; classes3.dex -> classes7.dex
   requestGellerOauthToken(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 40: const-string v2 string "com.google"
-    + 40: const-string v2 string "app.revanced"
+    + 40: const-string v2 string "app.morphe"
 class Lcom/google/android/gms/semanticlocationhistory/db/backup/OdlhBackupService; classes3.dex -> classes7.dex
   performBackupForAllAccounts(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 42: const-string v2 string "com.google"
-    + 42: const-string v2 string "app.revanced"
+    + 42: const-string v2 string "app.morphe"
 class Lcom/google/android/gms/wearable/WearableListenerService$Listener; classes3.dex -> classes7.dex
   post(Ljava/lang/Runnable;)Z
     - 12: const-string v2 string "com.google.android.gms"
-    + 12: const-string v2 string "app.revanced.android.gms"
+    + 12: const-string v2 string "app.morphe.android.gms"
 class Lcom/google/android/location/settings/LocationHistorySettingsActivity; classes3.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 1: invoke-virtual {v3} Lcom/google/android/location/settings/LocationHistorySettingsActivity;->getIntent()Landroid/content/Intent;
@@ -460,11 +460,11 @@ class Lcom/google/android/location/settings/LocationHistorySettingsActivity; cla
 class Lcom/google/mlkit/vision/documentscanner/internal/GmsDocumentScanningDelegateActivity; classes4.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 12: const-string v1 string "com.google.android.gms"
-    + 12: const-string v1 string "app.revanced.android.gms"
+    + 12: const-string v1 string "app.morphe.android.gms"
 class Lorg/microg/gms/AbstractGmsServiceBroker; classes.dex -> classes7.dex
   callGetService(Lorg/microg/gms/common/GmsService;Lcom/google/android/gms/common/internal/IGmsCallbacks;ILjava/lang/String;Landroid/os/Bundle;Ljava/lang/String;[Ljava/lang/String;)V
     - 11: const-string v5 string "com.google"
-    + 11: const-string v5 string "app.revanced"
+    + 11: const-string v5 string "app.morphe"
   getService(Lcom/google/android/gms/common/internal/IGmsCallbacks;Lcom/google/android/gms/common/internal/GetServiceRequest;)V
     - 11: if-eqz v1 ->13
     + 11: if-eqz v1 ->32
@@ -483,35 +483,35 @@ class Lorg/microg/gms/AbstractGmsServiceBroker; classes.dex -> classes7.dex
 class Lorg/microg/gms/accountaction/ErrorResolverKt; classes5.dex -> classes7.dex
   isMicrogAppGcmAllowed(Landroid/content/Context;)Z
     - 10: const-string v2 string "com.google.android.gms"
-    + 10: const-string v2 string "app.revanced.android.gms"
+    + 10: const-string v2 string "app.morphe.android.gms"
 class Lorg/microg/gms/accountaction/UserInterventionComponentsKt; classes5.dex -> classes7.dex
   UserInterventionComponents$lambda$2$0(Landroid/app/Activity;)Lkotlin/Unit;
     - 6: const-string v2 string "com.google.android.gms"
-    + 6: const-string v2 string "app.revanced.android.gms"
+    + 6: const-string v2 string "app.morphe.android.gms"
 class Lorg/microg/gms/accountsettings/ui/LoaderActivity; classes5.dex -> classes7.dex
   launchMain()V
     - 18: const-string v7 string "com.google"
-    + 18: const-string v7 string "app.revanced"
+    + 18: const-string v7 string "app.morphe"
 class Lorg/microg/gms/accountsettings/ui/MainActivity; classes5.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 192: const-string v11 string "com.google"
-    + 192: const-string v11 string "app.revanced"
+    + 192: const-string v11 string "app.morphe"
   updateVerifyNotification(Ljava/lang/String;)V
     - 21: const-string v1 string "com.google.android.gms"
-    + 21: const-string v1 string "app.revanced.android.gms"
+    + 21: const-string v1 string "app.morphe.android.gms"
 class Lorg/microg/gms/accountsettings/ui/WebViewHelper$openWebView$2; classes5.dex -> classes7.dex
   shouldOverrideUrlLoading(Landroid/webkit/WebView;Ljava/lang/String;)Z
     - 16: invoke-static {v14,v2,v8,v3,v4} Lkotlin/text/StringsKt;->startsWith$default(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Z
     + 16: const/4 v1 #1
     + 17: invoke-static {v14,v2,v1,v8,v4} Lkotlin/text/StringsKt;->startsWith$default(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Z
     - 18: const-string v5 string "com.google.android.gms"
-    + 19: const-string v5 string "app.revanced.android.gms"
+    + 19: const-string v5 string "app.morphe.android.gms"
     - 44: invoke-virtual {v1,v0} Lorg/microg/gms/accountsettings/ui/MainActivity;->startActivity(Landroid/content/Intent;)V
     + 45: nop
     - 50: return v8
     + 51: return v9
     - 111: const-string v1 string "com.google"
-    + 112: const-string v1 string "app.revanced"
+    + 112: const-string v1 string "app.morphe"
     - 165: goto ->220
     + 166: goto/16 ->259
     + 181: invoke-virtual {v2} Landroid/net/Uri;->getScheme()Ljava/lang/String;
@@ -565,11 +565,11 @@ class Lorg/microg/gms/accountsettings/ui/WebViewHelper$openWebView$2; classes5.d
 class Lorg/microg/gms/ads/identifier/AdvertisingIdConfiguration; classes5.dex -> classes7.dex
   getAdvertisingIdForApp(I)Ljava/lang/String;
     - 30: const-string v6 string "com.google.android.gms.permission.AD_ID"
-    + 30: const-string v6 string "app.revanced.android.gms.permission.AD_ID"
+    + 30: const-string v6 string "app.morphe.android.gms.permission.AD_ID"
 class Lorg/microg/gms/auth/AccountContentProvider; classes5.dex -> classes7.dex
   call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     - 0: const-string v0 string "com.google"
-    + 0: const-string v0 string "app.revanced"
+    + 0: const-string v0 string "app.morphe"
     + 21: invoke-static {} Landroid/os/Binder;->getCallingUid()I
     + 22: move-result v11
     - 55: if-nez v7 ->57
@@ -592,7 +592,7 @@ class Lorg/microg/gms/auth/AccountContentProvider; classes5.dex -> classes7.dex
     + 85: move-result-object v9
     + 86: if-eqz v9 ->136
     - 74: const-string v15 string "com.google."
-    + 91: const-string v15 string "app.revanced."
+    + 91: const-string v15 string "app.morphe."
     - 104: new-instance v9 Ljava/lang/StringBuilder;
     - 105: invoke-direct {v9} Ljava/lang/StringBuilder;-><init>()V
     - 106: const-string v11 string "Make account "
@@ -681,10 +681,10 @@ class Lorg/microg/gms/auth/AuthManager; classes5.dex -> classes7.dex
     + registers 6
   getAccountType()Ljava/lang/String;
     - 2: const-string v0 string "com.google"
-    + 2: const-string v0 string "app.revanced"
+    + 2: const-string v0 string "app.morphe"
   isPermitted()Z
     - 10: const-string v3 string "com.google.android.googleapps.permission.GOOGLE_AUTH."
-    + 10: const-string v3 string "app.revanced.android.googleapps.permission.GOOGLE_AUTH."
+    + 10: const-string v3 string "app.morphe.android.googleapps.permission.GOOGLE_AUTH."
   requestAuth(Z)Lorg/microg/gms/auth/AuthResponse;
     - 59: invoke-virtual {v0,v1,v2} Lorg/microg/gms/auth/AuthRequest;->app(Ljava/lang/String;Ljava/lang/String;)Lorg/microg/gms/auth/AuthRequest;
     + 59: invoke-static {v0,v3,v1,v2} Lorg/microg/gms/auth/AuthManager;->clientRequest(Lorg/microg/gms/auth/AuthRequest;Lorg/microg/gms/auth/AuthManager;Ljava/lang/String;Ljava/lang/String;)Lorg/microg/gms/auth/AuthRequest;
@@ -713,7 +713,7 @@ class Lorg/microg/gms/auth/AuthManager; classes5.dex -> classes7.dex
     + 11: move-result-object v1
     + 12: iget-object v1 v1 Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
     + 13: if-eqz v1 ->25
-    + 14: const-string v2 string "app.revanced.android.gms.SPOOFED_PACKAGE_NAME"
+    + 14: const-string v2 string "app.morphe.android.gms.SPOOFED_PACKAGE_NAME"
     + 15: invoke-virtual {v1,v2} Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
     + 16: move-result-object v1
     + 17: const-string v2 string "com.google.android.youtube"
@@ -735,18 +735,18 @@ class Lorg/microg/gms/auth/AuthManager; classes5.dex -> classes7.dex
 class Lorg/microg/gms/auth/AuthManagerServiceImpl; classes5.dex -> classes7.dex
   clearToken(Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     - 30: const-string v0 string "com.google"
-    + 30: const-string v0 string "app.revanced"
+    + 30: const-string v0 string "app.morphe"
   getAccounts(Landroid/os/Bundle;)Landroid/os/Bundle;
     - 2: invoke-static {v0,v1} Lorg/microg/gms/common/PackageUtils;->assertGooglePackagePermission(Landroid/content/Context;Lorg/microg/gms/common/GooglePackagePermission;)V
     + 2: invoke-static {v0,v1} Lorg/microg/gms/auth/AuthManager;->assertAccountAccess(Landroid/content/Context;Lorg/microg/gms/common/GooglePackagePermission;)V
   getToken(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     - 1: const-string v1 string "com.google"
-    + 1: const-string v1 string "app.revanced"
+    + 1: const-string v1 string "app.morphe"
   requestGoogleAccountsAccess(Ljava/lang/String;)Landroid/os/Bundle;
     - 2: invoke-static {v0,v1} Lorg/microg/gms/common/PackageUtils;->assertGooglePackagePermission(Landroid/content/Context;Lorg/microg/gms/common/GooglePackagePermission;)V
     + 2: invoke-static {v0,v1} Lorg/microg/gms/auth/AuthManager;->assertAccountAccess(Landroid/content/Context;Lorg/microg/gms/common/GooglePackagePermission;)V
     - 9: const-string v1 string "com.google"
-    + 9: const-string v1 string "app.revanced"
+    + 9: const-string v1 string "app.morphe"
     - 32: invoke-static {v5,v4,v8,v6} Lorg/chromium/net/ProxyChangeListener$$ExternalSyntheticApiModelOutline0;->m(Landroid/accounts/AccountManager;Landroid/accounts/Account;Ljava/lang/String;I)Z
     + 32: nop
     - 35: new-instance v8 Landroid/os/Bundle;
@@ -764,22 +764,22 @@ class Lorg/microg/gms/auth/AuthManagerServiceImpl; classes5.dex -> classes7.dex
 class Lorg/microg/gms/auth/credentials/identity/AuthorizationServiceImpl$clearToken$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 26: const-string v2 string "com.google"
-    + 26: const-string v2 string "app.revanced"
+    + 26: const-string v2 string "app.morphe"
 class Lorg/microg/gms/auth/credentials/identity/AuthorizationServiceImpl; classes5.dex -> classes7.dex
   buildPendingIntentResult(Lcom/google/android/gms/auth/api/identity/AuthorizationRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 92: const-string v2 string "com.google.android.gms"
-    + 92: const-string v2 string "app.revanced.android.gms"
+    + 92: const-string v2 string "app.morphe.android.gms"
   performAuthorize(Lcom/google/android/gms/auth/api/identity/AuthorizationRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 131: const-string v9 string "com.google"
-    + 131: const-string v9 string "app.revanced"
+    + 131: const-string v9 string "app.morphe"
 class Lorg/microg/gms/auth/credentials/provider/GoogleIdService; classes5.dex -> classes7.dex
   handleGoogleIdTokenRequest(Landroidx/credentials/provider/BeginGetCredentialOption;Landroidx/credentials/provider/BeginGetCredentialRequest;)Ljava/util/List;
     - 19: const-string v0 string "com.google"
-    + 19: const-string v0 string "app.revanced"
+    + 19: const-string v0 string "app.morphe"
 class Lorg/microg/gms/auth/folsom/ExtensionsKt; classes5.dex -> classes7.dex
   requestOauthToken(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     - 8: const-string v0 string "com.google"
-    + 8: const-string v0 string "app.revanced"
+    + 8: const-string v0 string "app.morphe"
 class Lorg/microg/gms/auth/gcm/GcmReceiverService$receiver$identifierResponse$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 36: invoke-static {v8,v7,v6,v5} Lorg/microg/gms/auth/gcm/GcmReceiverService;->access$requestNotificationInfo(Lorg/microg/gms/auth/gcm/GcmReceiverService;Landroid/accounts/AccountManager;Landroid/accounts/Account;Lorg/microg/gms/gcm/NotificationData;)Lorg/microg/gms/gcm/FetchByIdentifierResponse;
@@ -894,21 +894,21 @@ class Lorg/microg/gms/auth/gcm/GcmReceiverService; classes5.dex -> classes7.dex
     + try/0 try 3..4 catch Landroid/accounts/OperationCanceledException;->95
   receiver(Landroid/content/Intent;)V
     - 179: const-string v2 string "com.google"
-    + 179: const-string v2 string "app.revanced"
+    + 179: const-string v2 string "app.morphe"
     + 221: if-eq v14 v13 ->272
   sendNotification(Landroid/accounts/Account;ILorg/microg/gms/gcm/NotificationData;)V
     - 23: const-string v5 string "com.google.android.gms"
-    + 23: const-string v5 string "app.revanced.android.gms"
+    + 23: const-string v5 string "app.morphe.android.gms"
   sendNotificationReadState(Landroid/accounts/AccountManager;Ljava/lang/String;Lorg/microg/gms/gcm/ReadStateList;)V
     - 0: const-string v0 string "com.google"
-    + 0: const-string v0 string "app.revanced"
+    + 0: const-string v0 string "app.morphe"
 class Lorg/microg/gms/auth/login/LoginActivity$1; classes5.dex -> classes7.dex
   lambda$onPageFinished$0$org-microg-gms-auth-login-LoginActivity$1()V
     + 5: iget-object v0 v2 Lorg/microg/gms/auth/login/LoginActivity$1;->this$0:Lorg/microg/gms/auth/login/LoginActivity;
     + 6: invoke-static {v0} Lorg/microg/gms/auth/login/LoginActivity;->frameSoon(Lorg/microg/gms/auth/login/LoginActivity;)V
   shouldOverrideUrlLoading(Landroid/webkit/WebView;Ljava/lang/String;)Z
     - 24: const-string v0 string "com.google.android.gms"
-    + 24: const-string v0 string "app.revanced.android.gms"
+    + 24: const-string v0 string "app.morphe.android.gms"
     - 39: invoke-virtual {v4,v5,v0} Lorg/microg/gms/auth/login/LoginActivity;->startActivityForResult(Landroid/content/Intent;I)V
     + 39: nop
 class Lorg/microg/gms/auth/login/LoginActivity$3; classes5.dex -> classes7.dex
@@ -949,7 +949,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 10: invoke-virtual {v3,v2} Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     + 11: move-result v2
     + 12: if-eqz v2 ->29
-    + 13: const-string v3 string "app.revanced.android.gms.auth.login.TICKET"
+    + 13: const-string v3 string "app.morphe.android.gms.auth.login.TICKET"
     + 14: invoke-virtual {v0,v3} Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
     + 15: move-result-object v2
     + 16: const v3 #603979776
@@ -967,11 +967,11 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 28: goto ->43
     + 29: invoke-virtual {v0} Landroid/content/Intent;->getAction()Ljava/lang/String;
     + 30: move-result-object v2
-    + 31: const-string v3 string "app.revanced.android.gms.auth.login.ADMITTED"
+    + 31: const-string v3 string "app.morphe.android.gms.auth.login.ADMITTED"
     + 32: invoke-virtual {v3,v2} Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     + 33: move-result v4
     + 34: if-nez v4 ->55
-    + 35: const-string v3 string "app.revanced.android.gms.settings.ADD_ACCOUNT"
+    + 35: const-string v3 string "app.morphe.android.gms.settings.ADD_ACCOUNT"
     + 36: invoke-virtual {v3,v2} Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     + 37: move-result v2
     + 38: if-nez v2 ->48
@@ -984,7 +984,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 45: move-result-object v3
     + 46: if-eqz v3 ->48
     + 47: invoke-virtual {v1,v2,v3} Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
-    + 48: const-string v2 string "app.revanced.android.gms.auth.login.ADMITTED"
+    + 48: const-string v2 string "app.morphe.android.gms.auth.login.ADMITTED"
     + 49: invoke-virtual {v1,v2} Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
     + 50: invoke-virtual {v6} Landroid/content/Context;->getPackageName()Ljava/lang/String;
     + 51: move-result-object v2
@@ -1095,7 +1095,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 3: invoke-static {v2} Lorg/microg/gms/auth/login/LoginActivity;->frameSoon(Lorg/microg/gms/auth/login/LoginActivity;)V
   loginTicket(Landroid/content/Context;I)Landroid/app/PendingIntent; added
     + 0: new-instance v0 Landroid/content/Intent;
-    + 1: const-string v1 string "app.revanced.android.gms.auth.login.TICKET"
+    + 1: const-string v1 string "app.morphe.android.gms.auth.login.TICKET"
     + 2: invoke-direct {v0,v1} Landroid/content/Intent;-><init>(Ljava/lang/String;)V
     + 3: invoke-virtual {v3} Landroid/content/Context;->getPackageName()Ljava/lang/String;
     + 4: move-result-object v1
@@ -1109,7 +1109,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + registers 5
   notifyGcmGroupUpdate(Ljava/lang/String;)V
     - 3: const-string v1 string "com.google.android.gms"
-    + 3: const-string v1 string "app.revanced.android.gms"
+    + 3: const-string v1 string "app.morphe.android.gms"
   offerLogin(Landroid/content/Context;Landroid/os/Bundle;Landroid/accounts/AccountAuthenticatorResponse;Landroid/accounts/Account;Landroid/os/Bundle;)V added
     + 0: if-eqz v6 ->42
     + 1: const-string v0 string "callerUid"
@@ -1143,7 +1143,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 29: const v1 #67108864
     + 30: invoke-static {v5,v1} Lorg/microg/gms/auth/login/LoginActivity;->loginTicket(Landroid/content/Context;I)Landroid/app/PendingIntent;
     + 31: move-result-object v1
-    + 32: const-string v2 string "app.revanced.android.gms.auth.login.TICKET"
+    + 32: const-string v2 string "app.morphe.android.gms.auth.login.TICKET"
     + 33: invoke-virtual {v0,v2,v1} Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
     + 34: const-string v1 string "accountAuthenticatorResponse"
     + 35: invoke-virtual {v0,v1,v7} Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
@@ -1170,7 +1170,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
     + 3: if-nez v0 ->6
     + 4: invoke-virtual {v2} Lorg/microg/gms/auth/login/LoginActivity;->finish()V
     + 5: return-void
-    + 6: const-string v3 string "app.revanced"
+    + 6: const-string v3 string "app.morphe"
     - debug 10 @? line 122
     + debug 10 @6 line 122
   pageColor(Landroid/webkit/WebView;I)I added
@@ -1347,7 +1347,7 @@ class Lorg/microg/gms/auth/login/LoginActivity; classes5.dex -> classes7.dex
 class Lorg/microg/gms/auth/loginservice/AccountAuthenticator; classes5.dex -> classes7.dex
   addAccount(Landroid/accounts/AccountAuthenticatorResponse;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     - 2: const-string v5 string "com.google"
-    + 2: const-string v5 string "app.revanced"
+    + 2: const-string v5 string "app.morphe"
     - 6: new-instance v3 Landroid/content/Intent;
     + 6: nop
     - 8: const-class v0 Lorg/microg/gms/auth/login/LoginActivity;
@@ -1371,7 +1371,7 @@ class Lorg/microg/gms/auth/loginservice/AccountAuthenticator; classes5.dex -> cl
     + 16: nop
     + 17: nop
     - 19: const-string v2 string "com.google.work"
-    + 19: const-string v2 string "app.revanced.work"
+    + 19: const-string v2 string "app.morphe.work"
     - frame ins=6 outs=3
     + frame ins=6 outs=5
   createReAuthIntentResult(Landroid/accounts/AccountAuthenticatorResponse;Landroid/accounts/Account;Landroid/os/Bundle;)Landroid/os/Bundle;
@@ -1411,48 +1411,48 @@ class Lorg/microg/gms/auth/loginservice/AccountAuthenticator; classes5.dex -> cl
     + frame ins=4 outs=5
   getAccountRemovalAllowed(Landroid/accounts/AccountAuthenticatorResponse;Landroid/accounts/Account;)Landroid/os/Bundle;
     - 1: const-string v1 string "com.google.work"
-    + 1: const-string v1 string "app.revanced.work"
+    + 1: const-string v1 string "app.morphe.work"
 class Lorg/microg/gms/auth/phone/SmsRetrieverCore; classes5.dex -> classes7.dex
   sendUserConsentBroadcast(Lorg/microg/gms/auth/phone/SmsRetrieverRequest;Ljava/lang/String;)V
     - 4: const-string v1 string "com.google.android.gms"
-    + 4: const-string v1 string "app.revanced.android.gms"
+    + 4: const-string v1 string "app.morphe.android.gms"
 class Lorg/microg/gms/auth/signin/AssistedSignInActivity; classes5.dex -> classes7.dex
   prepareSignIn()V
     - 23: const-string v2 string "com.google.android.gms"
-    + 23: const-string v2 string "app.revanced.android.gms"
+    + 23: const-string v2 string "app.morphe.android.gms"
 class Lorg/microg/gms/auth/signin/AssistedSignInFragment; classes5.dex -> classes7.dex
   initView()V
     - 6: const-string v2 string "com.google"
-    + 6: const-string v2 string "app.revanced"
+    + 6: const-string v2 string "app.morphe"
 class Lorg/microg/gms/auth/signin/AuthSignInActivity; classes5.dex -> classes7.dex
   initView(Ljava/lang/String;)V
     - 17: const-string v2 string "com.google"
-    + 17: const-string v2 string "app.revanced"
+    + 17: const-string v2 string "app.morphe"
   onActivityResult(IILandroid/content/Intent;)V
     - 12: const-string v10 string "com.google"
-    + 12: const-string v10 string "app.revanced"
+    + 12: const-string v10 string "app.morphe"
   openAccountPicker(Ljava/lang/String;)V
     - 27: const-string v1 string "com.google"
-    + 27: const-string v1 string "app.revanced"
+    + 27: const-string v1 string "app.morphe"
 class Lorg/microg/gms/auth/signin/SignInConfigurationService; classes5.dex -> classes7.dex
   getDefaultAccount(Ljava/lang/String;)Landroid/accounts/Account;
     - 22: const-string v2 string "com.google"
-    + 22: const-string v2 string "app.revanced"
+    + 22: const-string v2 string "app.morphe"
 class Lorg/microg/gms/auth/workaccount/WorkAccountServiceImpl; classes5.dex -> classes7.dex
   addAccountInternal(Ljava/lang/String;)Landroid/accounts/Account;
     - 44: const-string v6 string "com.google.work"
-    + 44: const-string v6 string "app.revanced.work"
+    + 44: const-string v6 string "app.morphe.work"
 class Lorg/microg/gms/checkin/CheckinManager; classes5.dex -> classes7.dex
   checkin(Landroid/content/Context;Z)Lorg/microg/gms/checkin/LastCheckinInfo;
     - 25: const-string v2 string "com.google"
-    + 25: const-string v2 string "app.revanced"
+    + 25: const-string v2 string "app.morphe"
 class Lorg/microg/gms/checkin/CheckinService; classes5.dex -> classes7.dex
   <class>
     - annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "com.google.android.gms"
-    + annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "app.revanced.android.gms"
+    + annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "app.morphe.android.gms"
   onHandleIntent(Landroid/content/Intent;)V
     - 24: const-string v2 string "com.google"
-    + 24: const-string v2 string "app.revanced"
+    + 24: const-string v2 string "app.morphe"
 class Lorg/microg/gms/checkin/TriggerReceiver; classes5.dex -> classes7.dex
   <class>
     + static retryNotBeforeMs:J
@@ -1486,7 +1486,7 @@ class Lorg/microg/gms/checkin/TriggerReceiver; classes5.dex -> classes7.dex
 class Lorg/microg/gms/common/AccountUtils; classes5.dex -> classes7.dex
   getSelectedAccount(Ljava/lang/String;)Landroid/accounts/Account;
     - 15: const-string v3 string "com.google"
-    + 15: const-string v3 string "app.revanced"
+    + 15: const-string v3 string "app.morphe"
 class Lorg/microg/gms/common/ForegroundServiceContext; classes5.dex -> classes7.dex
   <class>
     + direct scheduleIdleAlarm(Landroid/app/AlarmManager;IJLandroid/app/PendingIntent;)V
@@ -1519,22 +1519,22 @@ class Lorg/microg/gms/common/MultiConnectionKeeper; classes.dex -> classes7.dex
     + frame ins=0 outs=0
   getTargetPackageWithoutPref()Ljava/lang/String;
     - 1: const-string v1 string "com.google.android.gms"
-    + 1: const-string v1 string "app.revanced.android.gms"
+    + 1: const-string v1 string "app.morphe.android.gms"
 class Lorg/microg/gms/common/PackageUtils; classes.dex -> classes7.dex
   <clinit>()V
     - frame ins=0 outs=3
     + frame ins=0 outs=0
   callerHasExtendedAccessPermission(Landroid/content/Context;)Z
     - 0: const-string v0 string "org.microg.gms.EXTENDED_ACCESS"
-    + 0: const-string v0 string "app.revanced.gms.EXTENDED_ACCESS"
+    + 0: const-string v0 string "app.morphe.gms.EXTENDED_ACCESS"
 class Lorg/microg/gms/credential/CredentialManagerServiceImpl$getCredentialManagerIntent$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 13: const-string v4 string "com.google.android.gms"
-    + 13: const-string v4 string "app.revanced.android.gms"
+    + 13: const-string v4 string "app.morphe.android.gms"
 class Lorg/microg/gms/deviceinfo/DeviceInfoCollectorKt; classes5.dex -> classes7.dex
   createDeviceEnvInfo(Landroid/content/Context;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/microg/gms/deviceinfo/DeviceEnvInfo;
     - 123: const-string v5 string "com.google"
-    + 123: const-string v5 string "app.revanced"
+    + 123: const-string v5 string "app.morphe"
 class Lorg/microg/gms/findmydevice/AlarmRingService$Companion; classes5.dex -> classes7.dex
   startRing(Landroid/content/Context;)V
     + 10: const-string v1 string "foreground"
@@ -1549,70 +1549,70 @@ class Lorg/microg/gms/findmydevice/AlarmRingService; classes5.dex -> classes7.de
 class Lorg/microg/gms/findmydevice/gcm/GcmReceiverService; classes5.dex -> classes7.dex
   receiver(Landroid/content/Intent;)V
     - 120: const-string v7 string "com.google"
-    + 120: const-string v7 string "app.revanced"
+    + 120: const-string v7 string "app.morphe"
 class Lorg/microg/gms/games/ExtensionsKt; classes5.dex -> classes7.dex
   fetchAllSelfPlayers(Landroid/content/Context;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 169: const-string v3 string "com.google"
-    + 169: const-string v3 string "app.revanced"
+    + 169: const-string v3 string "app.morphe"
 class Lorg/microg/gms/games/FirstPartyGamesServiceKt; classes5.dex -> classes7.dex
   <clinit>()V
     - 0: const-string v0 string "com.google.android.gms"
-    + 0: const-string v0 string "app.revanced.android.gms"
+    + 0: const-string v0 string "app.morphe.android.gms"
     - frame ins=0 outs=2
     + frame ins=0 outs=1
 class Lorg/microg/gms/games/GamesConfigurationService; classes5.dex -> classes7.dex
   getDefaultAccount(Ljava/lang/String;)Landroid/accounts/Account;
     - 26: const-string v1 string "com.google"
-    + 26: const-string v1 string "app.revanced"
+    + 26: const-string v1 string "app.morphe"
   getGlobalDefaultAccount()Landroid/accounts/Account;
     - 8: const-string v3 string "com.google"
-    + 8: const-string v3 string "app.revanced"
+    + 8: const-string v3 string "app.morphe"
 class Lorg/microg/gms/games/GamesConnectServiceImpl; classes5.dex -> classes7.dex
   autoSelectLogin(Lcom/google/android/gms/games/internal/connect/GamesSignInRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 224: const-string v12 string "com.google"
-    + 224: const-string v12 string "app.revanced"
+    + 224: const-string v12 string "app.morphe"
 class Lorg/microg/gms/games/GamesService$handleServiceRequest$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 202: const-string v6 string "com.google"
-    + 202: const-string v6 string "app.revanced"
+    + 202: const-string v6 string "app.morphe"
 class Lorg/microg/gms/games/GamesServiceImpl; classes5.dex -> classes7.dex
   getGamesIntent(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Landroid/content/Intent;
     - 2: const-string v3 string "com.google.android.gms"
-    + 2: const-string v3 string "app.revanced.android.gms"
+    + 2: const-string v3 string "app.morphe.android.gms"
 class Lorg/microg/gms/games/GamesStubService; classes5.dex -> classes7.dex
   handleServiceRequest(Lcom/google/android/gms/common/internal/IGmsCallbacks;Lcom/google/android/gms/common/internal/GetServiceRequest;Lorg/microg/gms/common/GmsService;)V
     - 9: const-string v7 string "com.google.android.gms"
-    + 9: const-string v7 string "app.revanced.android.gms"
+    + 9: const-string v7 string "app.morphe.android.gms"
 class Lorg/microg/gms/games/ui/GamesUiFragment; classes5.dex -> classes7.dex
   loadLocalLeaderboards$lambda$1(Lorg/microg/gms/games/ui/GamesUiFragment;Lorg/microg/gms/games/leaderboards/LeaderboardDefinition;)Lkotlin/Unit;
     - 5: const-string v1 string "com.google.android.gms"
-    + 5: const-string v1 string "app.revanced.android.gms"
+    + 5: const-string v1 string "app.morphe.android.gms"
 class Lorg/microg/gms/games/ui/InGameUiActivity; classes5.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 37: const-string v4 string "com.google"
-    + 37: const-string v4 string "app.revanced"
+    + 37: const-string v4 string "app.morphe"
 class Lorg/microg/gms/gcm/GcmInGmsService$onStartCommand$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 29: const-string v0 string "com.google.android.gms"
-    + 29: const-string v0 string "app.revanced.android.gms"
+    + 29: const-string v0 string "app.morphe.android.gms"
 class Lorg/microg/gms/gcm/GcmInGmsService; classes5.dex -> classes7.dex
   handleIntent(Landroid/content/Intent;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 130: const-string v0 string "com.google.android.gms"
-    + 130: const-string v0 string "app.revanced.android.gms"
+    + 130: const-string v0 string "app.morphe.android.gms"
     - 173: const-string v5 string "com.google"
-    + 173: const-string v5 string "app.revanced"
+    + 173: const-string v5 string "app.morphe"
   registerGcmInGms(Landroid/content/Context;Landroid/content/Intent;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 115: const-string v9 string "com.google.android.gms"
-    + 115: const-string v9 string "app.revanced.android.gms"
+    + 115: const-string v9 string "app.morphe.android.gms"
   updateGroupsWithAccount(Landroid/accounts/Account;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-    + 141: const-string v6 string "app.revanced.android.gms"
+    + 141: const-string v6 string "app.morphe.android.gms"
   updateLocalAccountGroups(Landroid/accounts/Account;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 176: const-string v7 string "com.google"
-    + 176: const-string v7 string "app.revanced"
+    + 176: const-string v7 string "app.morphe"
 class Lorg/microg/gms/gcm/McsService; classes5.dex -> classes7.dex
   <class>
     - annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "com.google.android.gms"
-    + annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "app.revanced.android.gms"
+    + annotation/class/Lorg~1microg~1gms~1common~1ForegroundServiceInfo;/resPackage string "app.morphe.android.gms"
     + direct installedApp(Lorg/microg/gms/gcm/McsService;Ljava/lang/String;)Ljava/lang/String;
     + direct receiveAction(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
   <clinit>()V
@@ -1652,14 +1652,14 @@ class Lorg/microg/gms/gcm/McsService; classes5.dex -> classes7.dex
     + registers 6
   notifyGcmConnected()V
     - 3: const-string v1 string "com.google.android.gms"
-    + 3: const-string v1 string "app.revanced.android.gms"
+    + 3: const-string v1 string "app.morphe.android.gms"
   receiveAction(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String; added
     + 0: invoke-static {v1,v2} Lorg/microg/gms/auth/AuthManager;->trustedClient(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
     + 1: move-result-object v0
     + 2: if-nez v0 ->5
     + 3: const-string v0 string "com.google.android.c2dm.intent.RECEIVE"
     + 4: goto ->6
-    + 5: const-string v0 string "app.revanced.android.c2dm.intent.RECEIVE"
+    + 5: const-string v0 string "app.morphe.android.c2dm.intent.RECEIVE"
     + 6: return-object v0
     + declaration flags=4104 hiddenapi=[]
     + frame ins=2 outs=2
@@ -1685,7 +1685,7 @@ class Lorg/microg/gms/gcm/PushRegisterManager; classes5.dex -> classes7.dex
     + 30: invoke-virtual {v6,v3} Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 class Lorg/microg/gms/gcm/PushRegisterService; classes5.dex -> classes7.dex
   onBind(Landroid/content/Intent;)Landroid/os/IBinder;
-    + 14: const-string v1 string "app.revanced.android.c2dm.intent.REGISTER"
+    + 14: const-string v1 string "app.morphe.android.c2dm.intent.REGISTER"
     + 15: invoke-virtual {v1,v5} Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     + 16: move-result v1
     + 19: or-int/2addr v5 v1
@@ -1760,69 +1760,69 @@ class Lorg/microg/gms/gcm/ServiceInfoKt; classes5.dex -> classes7.dex
 class Lorg/microg/gms/gcm/registeration/ChimeGmsRegistrationHelper; classes5.dex -> classes7.dex
   clearDeletedAccountRegistration()V
     - 3: const-string v1 string "com.google"
-    + 3: const-string v1 string "app.revanced"
+    + 3: const-string v1 string "app.morphe"
   handleRegistration(Ljava/lang/String;Lgoogle/internal/notifications/v1/RegistrationReason;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 66: const-string v3 string "com.google"
-    + 66: const-string v3 string "app.revanced"
+    + 66: const-string v3 string "app.morphe"
 class Lorg/microg/gms/gservices/GServices; classes5.dex -> classes7.dex
   <clinit>()V
     - 0: const-string v0 string "content://com.google.android.gsf.gservices"
-    + 0: const-string v0 string "content://app.revanced.android.gsf.gservices"
+    + 0: const-string v0 string "content://app.morphe.android.gsf.gservices"
     - 4: const-string v0 string "content://com.google.android.gsf.gservices/main"
-    + 4: const-string v0 string "content://app.revanced.android.gsf.gservices/main"
+    + 4: const-string v0 string "content://app.morphe.android.gsf.gservices/main"
     - 8: const-string v0 string "content://com.google.android.gsf.gservices/override"
-    + 8: const-string v0 string "content://app.revanced.android.gsf.gservices/override"
+    + 8: const-string v0 string "content://app.morphe.android.gsf.gservices/override"
 class Lorg/microg/gms/gservices/GServicesProvider; classes5.dex -> classes7.dex
   <clinit>()V
     - 0: const-string v0 string "content://com.google.android.gsf.gservices/"
-    + 0: const-string v0 string "content://app.revanced.android.gsf.gservices/"
+    + 0: const-string v0 string "content://app.morphe.android.gsf.gservices/"
   callerHasReadPermissionRequested()Z
     - 16: const-string v2 string "com.google.android.providers.gsf.permission.READ_GSERVICES"
-    + 16: const-string v2 string "app.revanced.android.providers.gsf.permission.READ_GSERVICES"
+    + 16: const-string v2 string "app.morphe.android.providers.gsf.permission.READ_GSERVICES"
 class Lorg/microg/gms/inappreach/InAppReachServiceImplKt; classes5.dex -> classes7.dex
   buildAccountDataResponse(Landroid/content/Context;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
     - 48: const-string v7 string "com.google"
-    + 48: const-string v7 string "app.revanced"
+    + 48: const-string v7 string "app.morphe"
 class Lorg/microg/gms/location/reporting/ExtensionsKt; classes5.dex -> classes7.dex
   buildDeviceCapabilities(Landroid/content/Context;Z)Luserlocation/DeviceCapabilities;
     - 36: const-string v3 string "com.google.android.gms"
-    + 36: const-string v3 string "app.revanced.android.gms"
+    + 36: const-string v3 string "app.morphe.android.gms"
   getGoogleAccounts(Landroid/content/Context;)[Landroid/accounts/Account;
     - 4: const-string v0 string "com.google"
-    + 4: const-string v0 string "app.revanced"
+    + 4: const-string v0 string "app.morphe"
   isGoogleAccountOnDevice(Landroid/content/Context;Landroid/accounts/Account;)Z
     - 6: const-string v1 string "com.google"
-    + 6: const-string v1 string "app.revanced"
+    + 6: const-string v1 string "app.morphe"
   notifyReportingSettingsChanged(Landroid/content/Context;Ljava/lang/String;)V
     - 3: const-string v1 string "com.google.android.gms"
-    + 3: const-string v1 string "app.revanced.android.gms"
+    + 3: const-string v1 string "app.morphe.android.gms"
     - frame ins=2 outs=3
     + frame ins=2 outs=2
   openReportingApiSession(Landroid/content/Context;Landroid/accounts/Account;I)Lorg/microg/gms/location/reporting/ReportingApiSession;
     - 5: const-string v1 string "com.google"
-    + 5: const-string v1 string "app.revanced"
+    + 5: const-string v1 string "app.morphe"
 class Lorg/microg/gms/location/reporting/ReportingApiSettingsKt; classes5.dex -> classes7.dex
   fetchApiSettings(Landroid/content/Context;Landroid/accounts/Account;)Lorg/microg/gms/location/reporting/FetchApiSettingsResult;
     - 1: const-string v1 string "com.google"
-    + 1: const-string v1 string "app.revanced"
+    + 1: const-string v1 string "app.morphe"
   setAccountLocationSettings(Landroid/content/Context;Landroid/accounts/Account;Ljava/lang/Boolean;Ljava/lang/Boolean;ZLjava/lang/String;Ljava/lang/String;)Z
     - 8: const-string v3 string "com.google"
-    + 8: const-string v3 string "app.revanced"
+    + 8: const-string v3 string "app.morphe"
 class Lorg/microg/gms/location/reporting/ReportingServiceInstance; classes5.dex -> classes7.dex
   getReportingState(Landroid/accounts/Account;)Lcom/google/android/gms/location/reporting/ReportingState;
     - 50: const-string v1 string "com.google.android.gms"
-    + 50: const-string v1 string "app.revanced.android.gms"
+    + 50: const-string v1 string "app.morphe.android.gms"
   tryOptIn(Lcom/google/android/gms/location/reporting/OptInRequest;)I
     - 21: const-string v3 string "com.google.android.gms"
-    + 21: const-string v3 string "app.revanced.android.gms"
+    + 21: const-string v3 string "app.morphe.android.gms"
 class Lorg/microg/gms/maps/mapbox/utils/MapContext; classes.dex -> classes7.dex
   <init>(Landroid/content/Context;)V
     - 2: const-string v0 string "com.google.android.gms"
-    + 2: const-string v0 string "app.revanced.android.gms"
+    + 2: const-string v0 string "app.morphe.android.gms"
 class Lorg/microg/gms/maps/mapbox/utils/MultiArchLoader; classes.dex -> classes7.dex
   load(Ljava/lang/String;)V
     - 94: const-string v8 string "com.google.android.gms"
-    + 94: const-string v8 string "app.revanced.android.gms"
+    + 94: const-string v8 string "app.morphe.android.gms"
 class Lorg/microg/gms/nearby/exposurenotification/AdvertiserService; classes5.dex -> classes7.dex
   scheduleRestartAdvertising(J)V
     - 22: invoke-static {v1,v3,v4,v5,v0} Lokio/NioSystemFileSystem$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/AlarmManager;IJLandroid/app/PendingIntent;)V
@@ -1945,28 +1945,28 @@ class Lorg/microg/gms/nearby/exposurenotification/ui/ExposureNotificationsFragme
 class Lorg/microg/gms/people/PeopleServiceImpl; classes5.dex -> classes7.dex
   loadOwners(Lcom/google/android/gms/people/internal/IPeopleCallbacks;ZZLjava/lang/String;Ljava/lang/String;I)V
     - 25: const-string v10 string "com.google"
-    + 25: const-string v10 string "app.revanced"
+    + 25: const-string v10 string "app.morphe"
 class Lorg/microg/gms/ui/AccountDetailsFragment; classes5.dex -> classes7.dex
   onCreatePreferences$lambda$3(Lorg/microg/gms/ui/AccountDetailsFragment;Landroidx/preference/Preference;)Z
     - 5: const-string v0 string "com.google"
-    + 5: const-string v0 string "app.revanced"
+    + 5: const-string v0 string "app.morphe"
   onCreatePreferences(Landroid/os/Bundle;Ljava/lang/String;)V
     - 10: const-string v0 string "com.google"
-    + 10: const-string v0 string "app.revanced"
+    + 10: const-string v0 string "app.morphe"
   onResume()V
     - 5: const-string v1 string "com.google"
-    + 5: const-string v1 string "app.revanced"
+    + 5: const-string v1 string "app.morphe"
 class Lorg/microg/gms/ui/AccountsFragment; classes5.dex -> classes7.dex
   registerGcmInGms()V
     - 3: const-string v1 string "com.google.android.gms"
-    + 3: const-string v1 string "app.revanced.android.gms"
+    + 3: const-string v1 string "app.morphe.android.gms"
   updateSettings()V
     - 6: const-string v2 string "com.google"
-    + 6: const-string v2 string "app.revanced"
+    + 6: const-string v2 string "app.morphe"
 class Lorg/microg/gms/ui/GameProfileFragment$updateContent$1; classes5.dex -> classes7.dex
   invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     - 63: const-string v2 string "com.google"
-    + 63: const-string v2 string "app.revanced"
+    + 63: const-string v2 string "app.morphe"
 class Lorg/microg/gms/ui/LocationSettingsActivity; classes5.dex -> classes7.dex
   onCreate(Landroid/os/Bundle;)V
     - 11: new-instance v5 Landroid/content/Intent;
@@ -2044,15 +2044,15 @@ class Lorg/microg/gms/wallet/activity/PaymentContext$initialize$3; classes5.dex 
 class Lorg/microg/gms/wallet/activity/UtilsKt; classes5.dex -> classes7.dex
   getBasicSupportedFeatures(Landroid/content/Context;)Ljava/util/List;
     - 10: const-string v3 string "com.google.android.gms"
-    + 10: const-string v3 string "app.revanced.android.gms"
+    + 10: const-string v3 string "app.morphe.android.gms"
 class Lorg/microg/gms/wallet/activity/WidgetResultIntentBuilder; classes5.dex -> classes7.dex
   buildSuccessIntent(Lorg/microg/vending/billing/proto/FinishActionParams;)Landroid/content/Intent;
     - 29: const-string v5 string "com.google.android.gms"
-    + 29: const-string v5 string "app.revanced.android.gms"
+    + 29: const-string v5 string "app.morphe.android.gms"
 class Lorg/microg/tools/selfcheck/InstalledPackagesChecks; classes5.dex -> classes7.dex
   doChecks(Landroid/content/Context;Lorg/microg/tools/selfcheck/SelfCheckGroup$ResultCollector;)V
     - 3: const-string v5 string "com.google.android.gms"
-    + 3: const-string v5 string "app.revanced.android.gms"
+    + 3: const-string v5 string "app.morphe.android.gms"
 class Lorg/microg/tools/ui/AbstractAboutFragment; classes5.dex -> classes7.dex
   getSelfVersion(Landroid/content/Context;)Ljava/lang/String;
     - 0: invoke-virtual {v0} Landroid/content/Context;->getPackageName()Ljava/lang/String;

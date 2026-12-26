@@ -89,7 +89,7 @@ class PushDexTest {
         for (name in listOf("other", "unknown", null)) assertEquals(name, installed(name))
         registered = listOf("other")
         assertEquals(youtube, installed(youtube))
-        assertEquals("app.revanced.android.c2dm.intent.RECEIVE", run(Release.MCS, Release.RECEIVE_ACTION, "service", "yt"))
+        assertEquals("app.morphe.android.c2dm.intent.RECEIVE", run(Release.MCS, Release.RECEIVE_ACTION, "service", "yt"))
         assertEquals("com.google.android.c2dm.intent.RECEIVE", run(Release.MCS, Release.RECEIVE_ACTION, "service", "other"))
     }
 
@@ -146,7 +146,7 @@ class PushDexTest {
         check(Release.PUSH_SERVICE, Release.PUSH_BIND) {
             insertBefore(
                 14,
-                "const-string/jumbo v1 \"app.revanced.android.c2dm.intent.REGISTER\"" to null,
+                "const-string/jumbo v1 \"app.morphe.android.c2dm.intent.REGISTER\"" to null,
                 "invoke-virtual {v1,v5} $text->equals(Ljava/lang/Object;)Z" to null,
                 "move-result v1" to null,
             )

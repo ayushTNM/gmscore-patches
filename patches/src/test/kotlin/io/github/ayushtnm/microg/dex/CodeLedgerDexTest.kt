@@ -94,9 +94,9 @@ class CodeLedgerDexTest {
             (0 until counts.length()).map { counts.getJSONObject(it) }
                 .filter { it.getString("kind") in Release.PHYSICAL_KINDS && it.getInt("after") > 0 }
                 .associate { countKey(it.getString("dex"), it.getString("kind"), it.getString("value")) to it.getInt("after") }
-        val notification = countKey("classes5.dex", "const-string", "app.revanced.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE")
+        val notification = countKey("classes5.dex", "const-string", "app.morphe.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE")
         assertEquals(1, expected[notification])
-        val personal = countKey("classes5.dex", "const-string", "app.revanced")
+        val personal = countKey("classes5.dex", "const-string", "app.morphe")
         assertEquals((expected - notification + (personal to expected.getValue(personal) + 1)).toSortedMap(), observed.toSortedMap())
     }
 

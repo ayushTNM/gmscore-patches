@@ -112,9 +112,11 @@ private fun checkLauncher(manifest: Document) {
     )
 }
 
-private fun isLauncher(component: Element) = component.childElements("intent-filter").any { filter ->
+internal const val LAUNCHER_CATEGORY = "android.intent.category.LAUNCHER"
+
+internal fun isLauncher(component: Element) = component.childElements("intent-filter").any { filter ->
     filter.childElements("action").any { it.attributeOrNull("android:name") == "android.intent.action.MAIN" } &&
-        filter.childElements("category").any { it.attributeOrNull("android:name") == "android.intent.category.LAUNCHER" }
+        filter.childElements("category").any { it.attributeOrNull("android:name") == LAUNCHER_CATEGORY }
 }
 
 private fun check(

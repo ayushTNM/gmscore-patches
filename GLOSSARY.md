@@ -42,7 +42,7 @@ _Avoid_: map, ledger, diff
 
 **Isolation**:
 The structural change that gives the patched app its own package, account types, authorities, permissions,
-processes and code identities in the `app.revanced` namespace, so that it does not claim stock Google identities.
+processes and code identities in the `app.morphe` (or `app.revanced`) namespace, so that it does not claim stock Google identities.
 It is not a claim about runtime behavior or account safety.
 _Avoid_: sandboxing, privacy protection, coexistence
 

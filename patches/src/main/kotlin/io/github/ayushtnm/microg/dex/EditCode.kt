@@ -48,6 +48,7 @@ import com.android.tools.smali.dexlib2.immutable.value.ImmutableStringEncodedVal
 import io.github.ayushtnm.microg.core.CLIENT_LOGIN
 import io.github.ayushtnm.microg.core.SETTINGS_ADD_ACCOUNT
 import io.github.ayushtnm.microg.core.Version
+import io.github.ayushtnm.microg.core.named
 import io.github.ayushtnm.microg.core.version
 import io.github.ayushtnm.microg.dex.CodeSites as Release
 
@@ -226,7 +227,7 @@ private fun trustedClient() = MutableMethodImplementation(6).apply {
         BuilderInstruction11x(Opcode.MOVE_RESULT_OBJECT, 1),
         BuilderInstruction22c(Opcode.IGET_OBJECT, 1, 1, ImmutableFieldReference(APPLICATION, "metaData", BUNDLE)),
         nop(), // 13: no metadata
-        BuilderInstruction31c(Opcode.CONST_STRING_JUMBO, 2, string("app.revanced.android.gms.SPOOFED_PACKAGE_NAME")),
+        BuilderInstruction31c(Opcode.CONST_STRING_JUMBO, 2, string("app.morphe.android.gms.SPOOFED_PACKAGE_NAME")),
         invoke(Opcode.INVOKE_VIRTUAL, BUNDLE, "getString", listOf(TEXT), TEXT, 1, 2),
         BuilderInstruction11x(Opcode.MOVE_RESULT_OBJECT, 1),
         BuilderInstruction31c(Opcode.CONST_STRING_JUMBO, 2, string(YOUTUBE)),
@@ -761,7 +762,8 @@ internal fun method(
 
 internal fun nop() = BuilderInstruction10x(Opcode.NOP)
 
-internal fun string(value: String) = ImmutableStringReference(value)
+/** A string of the new code. Names in it follow the chosen one. */
+internal fun string(value: String) = ImmutableStringReference(named(value))
 
 internal fun invoke(
     opcode: Opcode,
@@ -832,8 +834,8 @@ private const val INTENT = "Landroid/content/Intent;"
 private const val PARCELABLE = "Landroid/os/Parcelable;"
 private const val COMPONENT = "Landroid/content/ComponentName;"
 private const val TICKET = "Landroid/app/PendingIntent;"
-private const val TICKET_ACTION = "app.revanced.android.gms.auth.login.TICKET"
-private const val ADMITTED = "app.revanced.android.gms.auth.login.ADMITTED"
+private const val TICKET_ACTION = "app.morphe.android.gms.auth.login.TICKET"
+private const val ADMITTED = "app.morphe.android.gms.auth.login.ADMITTED"
 private const val AUTHENTICATOR_RESPONSE = "accountAuthenticatorResponse"
 private const val RE_AUTH = "re_auth_account"
 private const val IMMUTABLE = 0x04000000 // PendingIntent.FLAG_IMMUTABLE, ignored before API 23

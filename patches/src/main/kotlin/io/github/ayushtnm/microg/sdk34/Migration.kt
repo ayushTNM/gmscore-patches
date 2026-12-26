@@ -6,6 +6,8 @@ import io.github.ayushtnm.microg.core.COMPONENT_TAGS
 import io.github.ayushtnm.microg.core.MANIFEST
 import io.github.ayushtnm.microg.core.attributeOrNull
 import io.github.ayushtnm.microg.core.childElements
+import io.github.ayushtnm.microg.core.named
+import io.github.ayushtnm.microg.core.reviewed
 import io.github.ayushtnm.microg.core.sha256
 import io.github.ayushtnm.microg.core.since19
 import org.w3c.dom.Document
@@ -28,15 +30,15 @@ private val pushServices =
     )
 private val legacyGroups =
     mapOf(
-        "app.revanced.android.c2dm.permission.RECEIVE" to "android.permission-group.NETWORK",
-        "app.revanced.android.c2dm.permission.SEND" to "android.permission-group.NETWORK",
-        "app.revanced.android.gtalkservice.permission.GTALK_SERVICE" to "android.permission-group.MESSAGES",
+        "app.morphe.android.c2dm.permission.RECEIVE" to "android.permission-group.NETWORK",
+        "app.morphe.android.c2dm.permission.SEND" to "android.permission-group.NETWORK",
+        "app.morphe.android.gtalkservice.permission.GTALK_SERVICE" to "android.permission-group.MESSAGES",
     )
 
 /** The exact decoded manifest before this stage, including every filter, guard and private entry. */
 internal fun checkIntermediate(bytes: ByteArray) {
-    val hash = sha256(bytes)
-    val expected = since19("db26c4f46d784759979ef1d3e9dcffded408ce784ebfd352d66aaebe31c91ea5", "6814ad46541a39f2c4f94543b815679cb44d09a5be522f31d8f4e86309b72ec9")
+    val hash = sha256(reviewed(bytes.decodeToString()).encodeToByteArray())
+    val expected = since19("34922f8f768afeeaa39483afc3a49c7271639225fdc677401d715305af6a021c", "6dae5a28d31122432fb10819a215bfb383b3ed60a5e658b08dfc06b845083bf7")
     require(hash == expected) { "Unexpected pre-migration manifest $hash" }
 }
 
@@ -75,7 +77,7 @@ internal fun manifestPlan(manifest: Document): () -> Unit {
         }
     val keys = checkedExportKeys(writes.keys)
     val groups =
-        legacyGroups.map { (name, value) ->
+        legacyGroups.mapKeys { named(it.key) }.map { (name, value) ->
             root.childElements("permission").single { it.getAttribute(NAME) == name }.also { require(it.getAttribute(GROUP) == value) }
         }
     val requests = root.childElements("uses-permission")

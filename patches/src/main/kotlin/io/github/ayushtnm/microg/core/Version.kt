@@ -1,6 +1,5 @@
 package io.github.ayushtnm.microg.core
 
-import java.util.EnumMap
 import kotlin.reflect.KProperty
 
 /** The official microG Services releases these patches support, oldest first. Every other release is refused. */
@@ -25,16 +24,16 @@ internal fun selectVersion(name: String) {
     Release.checkTables()
 }
 
-/** An expected value that differs between releases: built once per release, for the [version] in force. */
+/** An expected value that depends on the release or on the chosen name: built once for each pair of [version] and [Namespace.BASE] in force. */
 internal class PerVersion<T : Any>(
     private val build: () -> T,
 ) {
-    private val values = EnumMap<Version, T>(Version::class.java)
+    private val values = HashMap<Pair<Version, String>, T>()
 
     operator fun getValue(
         owner: Any?,
         property: KProperty<*>,
-    ): T = synchronized(values) { values.getOrPut(version, build) }
+    ): T = synchronized(values) { values.getOrPut(version to Namespace.BASE, build) }
 }
 
 /** The value before and from 0.3.19. */
