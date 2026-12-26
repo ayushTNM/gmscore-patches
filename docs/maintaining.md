@@ -36,7 +36,7 @@ arguments to Gradle, such as `--offline`. The bundle, the APKs and the logs end 
 |---|---|
 | `base` | the companion and the sign-in theme |
 | `full` | `base` and the accounts patch: what users get by default |
-| `huawei` | `full` and Huawei sign-in |
+| `extras` | `full` and the patches that are off by default: Huawei sign-in and Hide icon from launcher |
 | `login` | `full` with the option Ask Google for its dark page |
 | `plain` | `full` without the sign-in theme |
 | `revanced` | `full` with the package name `app.revanced`. Expects `changes.txt` with that name in it |
@@ -62,7 +62,8 @@ git diff inventory
 
 Read that diff line by line and commit it with the code. It is the review: `verify` only proves that the APK has the
 changes in this file, not that they are right. The `base` expectation is derived from the same file, because the two
-outputs differ in one method body (`AuthManager.accountClient`). `huawei` is derived too: it adds two manifest entries. Do the same with `tools/audit types` and
+outputs differ in one method body (`AuthManager.accountClient`). `extras` is derived too: it adds two
+manifest entries and removes one. Do the same with `tools/audit types` and
 `types.txt`.
 
 `login.diff` and `plain.diff` hold what those two selections change on top of `changes.txt`. Make them again whenever

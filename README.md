@@ -17,6 +17,7 @@ YouTube Music, and both apps register for push notifications. Please
 | **microG companion** | On by default, and needed for the Morphe apps. Gives microG its own package name, connects it to the Morphe apps, handles push notifications and adds support for recent Android versions. Its option **Package name** has to match your YouTube, see [below](#which-package-name). |
 | **Accounts in YouTube and YouTube Music** | On by default. Lets the two apps use the accounts in microG. Without it they can't sign in. Does nothing if **microG companion** is off. |
 | **Sign-in page theme** | On by default. Gives the sign-in screen the look of the rest of microG, with dark mode, and shows Google's blue pattern behind the status bar. If dark mode doesn't work well on Google's page on your phone, turn on its option **Ask Google for its dark page**. |
+| **Hide icon from launcher** | Off by default. Removes microG's icon from the home screen and the app list. Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music. |
 | **Huawei sign-in** | Off by default. For Huawei phones on which Google refuses the sign-in, see [below](#huawei). |
 
 ## What you need

@@ -44,6 +44,11 @@ final class Pins {
             "For Huawei phones on which Google refuses the sign-in. Uses the sign-in settings of microG's own "
                     + "Huawei version, which leave the device registration and the device name out of sign-in requests.";
 
+    static final String ICON_NAME = "Hide icon from launcher";
+    static final String ICON_DESCRIPTION =
+            "Removes the icon of microG from the home screen and the app list. "
+                    + "Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music.";
+
     static final String THEME_NAME = "Sign-in page theme";
     static final String THEME_DESCRIPTION =
             "Gives the sign-in screen the look of the rest of microG, with dark mode, and lets the bars around Google's page "
