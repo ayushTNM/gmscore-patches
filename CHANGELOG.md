@@ -1,3 +1,9 @@
+## [1.0.0-dev.2](https://github.com/ayushTNM/gmscore-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **Hide icon from launcher:** Open microG from its app info page ([#18](https://github.com/ayushTNM/gmscore-patches/issues/18)) ([520161f](https://github.com/ayushTNM/gmscore-patches/commit/520161f563adde92281242594c354d713e34dfc9))
+
 ## 1.0.0-dev.1 (2026-12-26)
 
 ### ✨ New Features
