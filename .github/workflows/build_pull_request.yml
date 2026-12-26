@@ -53,7 +53,7 @@ jobs:
 
       - name: Check
         env:
-          GRADLE_ARGS: --no-daemon
+          GRADLE_ARGS: --no-daemon -PtestHeap=6g
         run: |
           export APK="$RUNNER_TEMP/microg.apk" DESKTOP="$RUNNER_TEMP/desktop.jar"
           tools/check "$RUNNER_TEMP/out"
