@@ -41,6 +41,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '21'
+          cache: 'gradle'
 
       # tools/check compares both files with their pinned SHA-256.
       - name: Download microG and Morphe Desktop
