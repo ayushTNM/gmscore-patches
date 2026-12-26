@@ -67,7 +67,7 @@ class EntryTest {
     }
 
     @Test
-    fun `hiding the icon takes away only the launcher category, with and without the companion`() {
+    fun `hiding the icon turns the launcher entry into an app info entry, with and without the companion`() {
         for (others in listOf(emptyList(), listOf(microgCompanion))) {
             // An unnamed patch runs first, so its finalize runs last.
             val probe =
@@ -78,6 +78,7 @@ class EntryTest {
                         assertEquals("org.microg.gms.ui.MainSettingsActivity", alias.getAttribute("android:targetActivity"))
                         val categories = manifest.elementsAt("manifest/application/activity-alias/intent-filter/category").map { it.getAttribute("android:name") }
                         assertTrue("android.intent.category.LAUNCHER" !in categories)
+                        assertEquals(1, categories.count { it == "android.intent.category.INFO" })
                         assertTrue(runCatching { hideLauncherIcon(manifest) }.exceptionOrNull() is IllegalArgumentException)
                     }
                 }

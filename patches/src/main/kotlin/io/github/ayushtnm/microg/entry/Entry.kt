@@ -136,7 +136,7 @@ val hideIcon =
     patch(
         name = "Hide icon from launcher",
         description = "Removes the icon of microG from the home screen and the app list. " +
-            "Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music.",
+            "Its settings still open with the Open button on its app info page, and from the MicroG settings in Morphe YouTube and YouTube Music.",
         default = false,
     ) {
         compatibleWith(standard)
