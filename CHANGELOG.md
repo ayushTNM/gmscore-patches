@@ -1,3 +1,10 @@
+## 1.0.0-dev.1 (2026-12-26)
+
+### ✨ New Features
+
+* Add `Hide icon from launcher` patch ([#17](https://github.com/ayushTNM/gmscore-patches/issues/17)) ([7331353](https://github.com/ayushTNM/gmscore-patches/commit/7331353050260eebef32289ef5757bc0158c6647))
+* **microG companion:** Add an option for the package name, `app.morphe` by default ([#15](https://github.com/ayushTNM/gmscore-patches/issues/15)) ([d4d9bb2](https://github.com/ayushTNM/gmscore-patches/commit/d4d9bb2df5e2b0f64ad0364045fa7a1a396d9f74))
+
 ## [1.0.0-beta.2](https://github.com/ayushTNM/gmscore-patches/compare/v1.0.0-beta.1...v1.0.0-beta.2) (2026-12-26)
 
 ### ✨ New Features
