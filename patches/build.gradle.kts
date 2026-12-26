@@ -179,6 +179,8 @@ tasks {
 
     named<Test>("test") {
         useJUnit()
+        // The tests decode the whole app, on every processor core at once.
+        providers.gradleProperty("testHeap").orNull?.let { maxHeapSize = it }
 
         // Every test reads the standard input APK from the APK environment variable.
         inputs.file(standardApk.map { File(it) }).withPropertyName("apk").withPathSensitivity(PathSensitivity.NONE)

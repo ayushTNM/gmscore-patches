@@ -105,10 +105,15 @@ compares `sites.json` with the APK.
 
 ## Release
 
-1. Set the version in `gradle.properties` and `Pins.java`, and run the full check for every microG version.
-2. Take `patches.mpp` from one of those runs. Two builds of the same code differ, because the manifest holds the build
-   time, so patch and audit the other microG versions with that same file.
-3. Test it on a phone.
-4. Publish it as `patches-<version>.mpp` in a GitHub release with the tag `v<version>`.
-5. Point `patches-bundle.json` on `main` to that file. Do this last: Morphe Manager reads it and offers the download to
-   everyone who added this repository. A source with "Pre-release patches" on reads the file on `dev` instead.
+[CONTRIBUTING.md](../CONTRIBUTING.md) describes the branches and the titles of pull requests. Never set a version or edit
+`CHANGELOG.md` or `patches-bundle.json` by hand: the Release workflow does that from the commit messages.
+
+1. Merge the pull requests into `dev` with a squash. The Check workflow then runs `tools/check` for every microG version.
+2. Start the Release workflow on `dev`: `gh workflow run release.yml --ref dev`. It publishes `v<version>-dev.<n>`, which
+   Morphe Manager offers to sources with "Pre-release patches" on.
+3. Test that pre-release on a phone.
+4. Merge the open pull request from `dev` to `main` with a merge commit. The Release workflow publishes `v<version>` for
+   everyone and merges `main` back into `dev`.
+
+GitHub builds the released file again, so it isn't the same file as the one you tested. Only the version and the build
+time in its manifest should differ.

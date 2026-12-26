@@ -6,9 +6,11 @@ The repository restarts from a parentless commit built from an allowlisted Morph
 histories. Those histories mixed prototype code and APK-era work that this project must not reuse; a clean root
 makes the allowlist reviewable and keeps old code out of the build. Both old histories are kept as local
 `legacy/main` and `legacy/dev` branches with their tags and licenses, and the local version restarts at `1.0.0`.
-Tags are plain, such as `v1.0.0-beta.1`. The old project only used `v1.0.0-dev.1` to `dev.3`, so nothing collides.
+Tags are plain, such as `v1.0.0-beta.1`. The old tags `v1.0.0-dev.1` to `dev.3` moved to `legacy/v1.0.0-dev.N`, because
+pre-releases now use that numbering.
 
 ## Consequences
 
 - No pull request can cross the two histories.
-- `main` starts with the first beta as a single commit. The old `main` moves to `legacy/main`; the old `dev` stays.
+- `main` starts with the first beta as a single commit. The old `main` moves to `legacy/main` and the old
+  `dev` to `legacy/dev`.

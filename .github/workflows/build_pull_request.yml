@@ -1,0 +1,73 @@
+name: Check
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - dev
+  pull_request:
+    branches:
+      - dev
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # tools/check in full, for every supported microG version.
+  check:
+    name: microG ${{ matrix.microg }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - microg: 0.3.19
+            url: https://github.com/microg/GmsCore/releases/download/v0.3.19.252432/com.google.android.gms-252432038.apk
+          - microg: 0.3.18
+            url: https://github.com/microg/GmsCore/releases/download/v0.3.18.252432/com.google.android.gms-252432036.apk
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          cache: 'gradle'
+
+      # tools/check compares both files with their pinned SHA-256.
+      - name: Download microG and Morphe Desktop
+        env:
+          MICROG_URL: ${{ matrix.url }}
+          DESKTOP_URL: https://github.com/MorpheApp/morphe-desktop/releases/download/v2.7.0/morphe-desktop-2.7.0-all.jar
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/microg.apk" "$MICROG_URL"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/desktop.jar" "$DESKTOP_URL"
+
+      - name: Check
+        env:
+          GRADLE_ARGS: --no-daemon -PtestHeap=6g
+        run: |
+          export APK="$RUNNER_TEMP/microg.apk" DESKTOP="$RUNNER_TEMP/desktop.jar"
+          tools/check "$RUNNER_TEMP/out"
+
+      - name: Upload the patches file
+        uses: actions/upload-artifact@v7
+        with:
+          name: patches-checked-on-${{ matrix.microg }}
+          path: ${{ runner.temp }}/out/patches.mpp
+
+      - name: Upload the logs
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs-${{ matrix.microg }}
+          path: ${{ runner.temp }}/out/*.log
