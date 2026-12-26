@@ -6,7 +6,7 @@ import java.nio.file.Path;
 import java.util.List;
 
 /**
- * {@code tools/phase1 preflight APK}, {@code tools/phase1 patch MPP APK OUT [base|full|huawei|login|plain|alone|revanced]} and {@code tools/phase1 signed SIGNED}.
+ * {@code tools/phase1 preflight APK}, {@code tools/phase1 patch MPP APK OUT [base|full|extras|login|plain|alone|revanced]} and {@code tools/phase1 signed SIGNED}.
  *
  * <p>Exit status 0 on success; 1 for an expected rejection, whose MG1 line (for {@code signed}, its
  * {@code signed: <reason>} line) is the last line on stderr; 2 for a usage error; 3 for any other failure,
@@ -17,7 +17,7 @@ public final class Main {
     static final int USAGE = 2;
     static final int FAILED = 3;
     static final String USAGE_LINE =
-            "usage: tools/phase1 preflight APK | patch MPP APK OUT [base|full|huawei|login|plain|alone|revanced] | signed SIGNED";
+            "usage: tools/phase1 preflight APK | patch MPP APK OUT [base|full|extras|login|plain|alone|revanced] | signed SIGNED";
 
     private Main() {}
 
@@ -33,7 +33,7 @@ public final class Main {
                 Bundle.Profile profile = switch (args.length == 4 ? "full" : args[4]) {
                     case "base" -> Bundle.Profile.BASE;
                     case "full" -> Bundle.Profile.FULL;
-                    case "huawei" -> Bundle.Profile.HUAWEI;
+                    case "extras" -> Bundle.Profile.EXTRAS;
                     case "login" -> Bundle.Profile.LOGIN;
                     case "plain" -> Bundle.Profile.PLAIN;
                     case "alone" -> Bundle.Profile.ALONE;

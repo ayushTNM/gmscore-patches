@@ -32,7 +32,7 @@ import java.util.zip.ZipFile;
 final class Bundle {
     private Bundle() {}
 
-    enum Profile { BASE, FULL, HUAWEI, LOGIN, PLAIN, ALONE, REVANCED }
+    enum Profile { BASE, FULL, EXTRAS, LOGIN, PLAIN, ALONE, REVANCED }
 
     /** Unnamed dependencies execute first, followed by each selected root, in order. */
     record Selection(List<Patch> roots, List<Patch> dependencies) {}
@@ -52,10 +52,11 @@ final class Bundle {
 
     /** Also used to verify the declarations discovered by the isolated JVM fixture host. */
     static Selection selectDeclarations(Set<Patch> patches, Profile profile) throws Mg1 {
-        if (patches.size() != 4) throw new Mg1("bundle", "selection", 4, patches.size());
+        if (patches.size() != 5) throw new Mg1("bundle", "selection", 5, patches.size());
         Patch entry = named(patches, Pins.PATCH_NAME, Pins.PATCH_DESCRIPTION, true);
         Patch accounts = named(patches, Pins.ACCOUNTS_NAME, Pins.ACCOUNTS_DESCRIPTION, true);
         Patch huawei = named(patches, Pins.HUAWEI_NAME, Pins.HUAWEI_DESCRIPTION, false);
+        Patch icon = named(patches, Pins.ICON_NAME, Pins.ICON_DESCRIPTION, false);
         Patch theme = named(patches, Pins.THEME_NAME, Pins.THEME_DESCRIPTION, true);
         checkOption(theme, Pins.OPTION_KEY, false, Pins.OPTION_TITLE, Pins.OPTION_DESCRIPTION, null);
         checkOption(entry, Pins.NAME_KEY, Pins.MORPHE, Pins.NAME_TITLE, Pins.NAME_DESCRIPTION, Pins.NAME_VALUES);
@@ -75,14 +76,14 @@ final class Bundle {
         Mg1.require(chain.size() == Pins.DEPENDENCY_DEPTH, "bundle", "metadata");
         Collections.reverse(chain);
         // The other patches need only the check of the input, and edit after everything else.
-        for (Patch extra : List.of(accounts, huawei, theme)) {
+        for (Patch extra : List.of(accounts, huawei, icon, theme)) {
             Mg1.require(extra.getAvailability() != null && extra.getDependencies().equals(Set.of(chain.get(0)))
                     && extra.getFinalizeBlock$morphe_patcher() != null, "bundle", "metadata");
         }
         List<Patch> roots = switch (profile) {
             case BASE -> List.of(entry, theme);
             case FULL, LOGIN, REVANCED -> List.of(entry, theme, accounts);
-            case HUAWEI -> List.of(entry, theme, accounts, huawei);
+            case EXTRAS -> List.of(entry, theme, accounts, huawei, icon);
             case PLAIN -> List.of(entry, accounts);
             // The accounts patch has to leave the app alone here.
             case ALONE -> List.of(theme, huawei, accounts);
@@ -201,7 +202,7 @@ final class Bundle {
             }
             // The JVM loader alone would not notice a missing Android entry point.
             Mg1.require(manifest && dex && indexed && names.contains(holder + ".class"), "bundle", "metadata");
-            Mg1.require(getters.equals(Set.of("getCompanion", "getMicrogCompanion", "getAccounts", "getHuaweiSignIn",
+            Mg1.require(getters.equals(Set.of("getCompanion", "getMicrogCompanion", "getAccounts", "getHuaweiSignIn", "getHideIcon",
                     "getSignInTheme")), "bundle", "metadata");
         }
     }

@@ -15,6 +15,7 @@ import io.github.ayushtnm.microg.core.Version
 import io.github.ayushtnm.microg.core.addHuaweiDefaults
 import io.github.ayushtnm.microg.core.addServiceAliases
 import io.github.ayushtnm.microg.core.companionName
+import io.github.ayushtnm.microg.core.hideLauncherIcon
 import io.github.ayushtnm.microg.core.validateInput
 import io.github.ayushtnm.microg.dex.allowAccounts
 import io.github.ayushtnm.microg.dex.isolateCode
@@ -48,6 +49,8 @@ private val standard =
 /** With a root mount Android keeps the manifest of the installed app, and every patch here changes the manifest or needs one that does. */
 private fun unlessMounted(installer: InstallerType) = if (installer == InstallerType.MOUNT) PatchAvailability.UNAVAILABLE else PatchAvailability.ENABLED
 
+private fun offUnlessChosen(installer: InstallerType) = if (installer == InstallerType.MOUNT) PatchAvailability.UNAVAILABLE else PatchAvailability.DISABLED
+
 /** Everything except the target SDK. The checks compare the finished app with this stage. */
 internal val companion =
     patch {
@@ -73,7 +76,7 @@ val microgCompanion =
     }
 
 // The patches below edit in finalize, so after all exact checks of the companion. Without it the accounts patch has nothing to
-// do, and the other two work on microG as it is.
+// do, and the others work on microG as it is.
 
 @Suppress("unused")
 val accounts =
@@ -123,7 +126,21 @@ val huaweiSignIn =
         default = false,
     ) {
         compatibleWith(standard)
-        availability { installer, _ -> if (installer == InstallerType.MOUNT) PatchAvailability.UNAVAILABLE else PatchAvailability.DISABLED }
+        availability { installer, _ -> offUnlessChosen(installer) }
         dependsOn(validateInput)
         finalize { document(MANIFEST).use { addHuaweiDefaults(it) } }
+    }
+
+@Suppress("unused")
+val hideIcon =
+    patch(
+        name = "Hide icon from launcher",
+        description = "Removes the icon of microG from the home screen and the app list. " +
+            "Its settings still open from the MicroG settings in Morphe YouTube and YouTube Music.",
+        default = false,
+    ) {
+        compatibleWith(standard)
+        availability { installer, _ -> offUnlessChosen(installer) }
+        dependsOn(validateInput)
+        finalize { document(MANIFEST).use { hideLauncherIcon(it) } }
     }

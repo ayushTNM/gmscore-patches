@@ -36,7 +36,7 @@ step build ./gradlew ${GRADLE_ARGS-} "${tasks[@]}"
 version=$(sed -n 's/^version = //p' gradle.properties)
 cp "patches/build/libs/patches-$version.mpp" "$out/patches.mpp"
 # revanced expects changes.txt with the other name.
-for selection in base full huawei revanced; do
+for selection in base full extras revanced; do
   step "patch-$selection" tools/phase1 patch "$out/patches.mpp" "$APK" "$out/$selection.apk" "$selection"
   step "audit-$selection" tools/audit verify "$APK" "$out/$selection.apk" "$inventory/changes.txt" jvm "$selection"
 done
