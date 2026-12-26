@@ -28,7 +28,7 @@ tools/check /new/directory         # before a release
 
 Run it once for each supported microG version, with `APK` set to that file. It works on the version it finds there.
 
-Both build the bundle, patch the APK six times through the real bundle loader and compare each result with the reviewed
+Both build the bundle, patch the APK seven times through the real bundle loader and compare each result with the reviewed
 changes. The full run adds the unit tests, the format check and the audit's self test. `GRADLE_ARGS` passes extra
 arguments to Gradle, such as `--offline`. The bundle, the APKs and the logs end up in the directory.
 
@@ -39,6 +39,7 @@ arguments to Gradle, such as `--offline`. The bundle, the APKs and the logs end 
 | `huawei` | `full` and Huawei sign-in |
 | `login` | `full` with the option Ask Google for its dark page |
 | `plain` | `full` without the sign-in theme |
+| `revanced` | `full` with the package name `app.revanced`. Expects `changes.txt` with that name in it |
 | `alone` | the sign-in theme and Huawei sign-in without the companion. The accounts patch is selected too, and has to skip itself |
 
 What each part catches:

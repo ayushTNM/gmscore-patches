@@ -3,6 +3,8 @@ package tools.audit;
 /** Expected edits, independent of APK signing/ABI mode. Never infer them from the output. */
 enum PatchProfile {
     BASE, FULL, HUAWEI,
+    /** FULL under the name app.revanced. */
+    REVANCED,
     /** Without the companion: microG keeps its identity. */
     ALONE;
 
@@ -11,8 +13,14 @@ enum PatchProfile {
             case "base" -> BASE;
             case "full" -> FULL;
             case "huawei" -> HUAWEI;
+            case "revanced" -> REVANCED;
             case "alone" -> ALONE;
             default -> null;
         };
+    }
+
+    /** The start of every name the companion takes. */
+    String base() {
+        return this == REVANCED ? "app.revanced" : "app.morphe";
     }
 }

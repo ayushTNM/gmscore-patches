@@ -48,7 +48,7 @@ class EntryTest {
                 patch {
                     finalize {
                         val manifest = readDocument(MANIFEST)
-                        val renamed = if (others.isEmpty()) "com.google.android.gms" else "app.revanced.android.gms"
+                        val renamed = if (others.isEmpty()) "com.google.android.gms" else "app.morphe.android.gms"
                         assertEquals(renamed, manifest.documentElement.getAttribute("package"))
                         val added = manifest.elementsAt("manifest/application/meta-data").takeLast(2)
                         assertEquals(
@@ -84,7 +84,7 @@ class EntryTest {
     }
 
     @Test
-    fun `users see four choices, one with an option`() {
+    fun `users see four choices, two with an option`() {
         assertEquals("microG companion", microgCompanion.name)
         assertEquals("Accounts in YouTube and YouTube Music", accounts.name)
         for (architecture in ApkArchitecture.entries) {
@@ -103,7 +103,8 @@ class EntryTest {
         }
         for (patch in extras + microgCompanion + accounts) {
             assertEquals(patch != huaweiSignIn, patch.default)
-            assertEquals(if (patch == signInTheme) setOf(DARK_PAGE) else emptySet(), patch.options.keys)
+            val option = mapOf<Patch, Set<String>>(signInTheme to setOf(DARK_PAGE), microgCompanion to setOf("companionName"))
+            assertEquals(option[patch].orEmpty(), patch.options.keys)
             assertEquals(
                 listOf(
                     Compatibility(

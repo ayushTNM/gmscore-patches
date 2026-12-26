@@ -109,7 +109,7 @@ internal object ResourceRows {
     }
 
     /** The rows of the account registration and click-path XML resources, sorted by key. */
-    val xml: List<Row> =
+    val xml: List<Row> by PerVersion {
         buildList {
             Release.REGISTRATIONS.forEach {
                 add(Row(it.resource, null, it.root, null, "android:accountType", it.accountType, Namespace.accounts.getValue(it.accountType)))
@@ -123,6 +123,7 @@ internal object ResourceRows {
                 add(Row(it.resource, null, it.path, it.value, it.discriminator, it.value, it.value, ownerAttribute = it.discriminator))
             }
         }.sortedBy { it.key }.frozen().also(::checkKeys)
+    }
 
     private fun checkKeys(rows: List<Row>) = check(rows.distinctBy { it.key }.size == rows.size) { "Duplicate resource row" }
 

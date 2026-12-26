@@ -55,6 +55,15 @@ final class Pins {
             "Only for phones on which dark mode doesn't work well on the sign-in page. Google then sends its own dark page, "
                     + "instead of the phone darkening the light one.";
 
+    static final String MORPHE = "app.morphe";
+    static final String REVANCED = "app.revanced";
+    static final String NAME_KEY = "companionName";
+    static final String NAME_TITLE = "Package name";
+    static final String NAME_DESCRIPTION =
+            "The name under which YouTube and YouTube Music look for microG. Morphe Patches 2.8.0 and later use app.morphe. "
+                    + "Choose app.revanced only for apps patched with Morphe Patches 2.7.0 or older.";
+    static final Map<String, String> NAME_VALUES = Map.of("Morphe (app.morphe)", MORPHE, "ReVanced (app.revanced)", REVANCED);
+
     /** The number of unnamed dependencies of the companion: companion, isolateCode, validateResources, validateInput. */
     static final int DEPENDENCY_DEPTH = 4;
 

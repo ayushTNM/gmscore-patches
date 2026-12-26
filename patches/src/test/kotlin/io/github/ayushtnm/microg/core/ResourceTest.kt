@@ -103,7 +103,7 @@ class ResourceTest {
                     dependsOn(isolateCode)
                     execute {
                         val base = read()
-                        assertEquals("app.revanced.android.gms", base.packageId)
+                        assertEquals("app.morphe.android.gms", base.packageId)
                         assertEquals(SETTINGS_ADD_ACCOUNT, base.xml.getValue(ACCOUNTS).intent(LOGIN).getAttribute("android:action"))
                         assertEquals(
                             manifest.elementsNamed("action").map { it.getAttribute("android:name") },
@@ -121,64 +121,64 @@ class ResourceTest {
     @Test
     fun `the expected values change`() {
         val (isolated, isolatedXml) = Isolated.documents
-        assertEquals("app.revanced.android.gms", isolated.documentElement.getAttribute("package"))
+        assertEquals("app.morphe.android.gms", isolated.documentElement.getAttribute("package"))
         assertEquals(
             listOf(
-                "app.revanced.android.gsf.gservices",
-                "app.revanced.settings",
-                "app.revanced.android.gsf.subscribedfeeds",
-                "app.revanced.android.gms.fileprovider",
-                "app.revanced.android.gms.auth.accounts",
-                "app.revanced.android.gms.chimera",
-                "app.revanced.android.gms.fonts",
-                "app.revanced.android.gms.phenotype",
-                "app.revanced.android.gms.microg.location.export",
-                "app.revanced.android.gms.microg.profile",
-                "app.revanced.android.gms.microg.exposure.export",
-                "app.revanced.android.gms.microg.settings",
-                "app.revanced.android.gms.androidx-startup",
+                "app.morphe.android.gsf.gservices",
+                "app.morphe.settings",
+                "app.morphe.android.gsf.subscribedfeeds",
+                "app.morphe.android.gms.fileprovider",
+                "app.morphe.android.gms.auth.accounts",
+                "app.morphe.android.gms.chimera",
+                "app.morphe.android.gms.fonts",
+                "app.morphe.android.gms.phenotype",
+                "app.morphe.android.gms.microg.location.export",
+                "app.morphe.android.gms.microg.profile",
+                "app.morphe.android.gms.microg.exposure.export",
+                "app.morphe.android.gms.microg.settings",
+                "app.morphe.android.gms.androidx-startup",
             ),
             isolated.elementsNamed("provider").map { it.getAttribute("android:authorities") },
         )
-        assertEquals(listOf("app.revanced.android.gms"), isolated.elementsNamed("library").map { it.getAttribute("android:name") })
-        assertEquals("app.revanced.unstable", isolated.component("service", Release.DROIDGUARD_SERVICE).getAttribute("android:process"))
+        assertEquals(listOf("app.morphe.android.gms"), isolated.elementsNamed("library").map { it.getAttribute("android:name") })
+        assertEquals("app.morphe.unstable", isolated.component("service", Release.DROIDGUARD_SERVICE).getAttribute("android:process"))
         assertEquals(
-            listOf("app.revanced.android.googleapps.permission.GOOGLE_AUTH"),
+            listOf("app.morphe.android.googleapps.permission.GOOGLE_AUTH"),
             isolated.elementsNamed("permission-tree").map { it.getAttribute("android:name") },
         )
         assertEquals(
-            listOf("app.revanced.android.gms.permission.CAR_INFORMATION"),
+            listOf("app.morphe.android.gms.permission.CAR_INFORMATION"),
             isolated.elementsNamed("permission-group").map { it.getAttribute("android:name") },
         )
         val permissions = isolated.elementsNamed("permission").map { it.getAttribute("android:name") }
         assertEquals(25, permissions.size)
-        assertTrue(permissions.all { it.startsWith("app.revanced.") })
-        assertTrue("app.revanced.gms.PROVISION" in permissions)
-        assertTrue("app.revanced.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" in permissions)
+        assertTrue(permissions.all { it.startsWith("app.morphe.") })
+        assertTrue("app.morphe.gms.PROVISION" in permissions)
+        assertTrue("app.morphe.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" in permissions)
         assertEquals(
-            List(3) { "app.revanced.android.gms.permission.CAR_INFORMATION" },
+            List(3) { "app.morphe.android.gms.permission.CAR_INFORMATION" },
             isolated.elementsNamed("permission").map { it.getAttribute("android:permissionGroup") }.filter { it.startsWith("app.") },
         )
 
         val requests = isolated.elementsNamed("uses-permission").map { it.getAttribute("android:name") }
         assertEquals(since19(65, 67), requests.size)
-        assertEquals(since19(10, 11), requests.count { it.startsWith("app.revanced.") })
+        assertEquals(since19(10, 11), requests.count { it.startsWith("app.morphe.") })
         assertEquals(since19(55, 56), requests.count { it.startsWith("android.permission.") })
         assertTrue(requests.all { it in permissions || it.startsWith("android.permission.") })
 
-        assertEquals("app.revanced.gms.PROVISION", isolated.component("service", "org.microg.gms.provision.ProvisionService").getAttribute("android:permission"))
+        assertEquals("app.morphe.gms.PROVISION", isolated.component("service", "org.microg.gms.provision.ProvisionService").getAttribute("android:permission"))
         assertEquals(
-            "app.revanced.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK",
+            "app.morphe.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK",
             isolated.component("service", "com.google.android.gms.nearby.exposurenotification.WakeUpService").getAttribute("android:permission"),
         )
         val settings = isolated.component("provider", "org.microg.gms.settings.SettingsProvider")
-        assertEquals("app.revanced.android.gms.permission.READ_SETTINGS", settings.getAttribute("android:readPermission"))
-        assertEquals("app.revanced.android.gms.permission.WRITE_SETTINGS", settings.getAttribute("android:writePermission"))
+        assertEquals("app.morphe.android.gms.permission.READ_SETTINGS", settings.getAttribute("android:readPermission"))
+        assertEquals("app.morphe.android.gms.permission.WRITE_SETTINGS", settings.getAttribute("android:writePermission"))
 
-        assertEquals("app.revanced", isolatedXml.getValue("res/xml/authenticator.xml").documentElement.getAttribute("android:accountType"))
-        assertEquals("app.revanced.work", isolatedXml.getValue("res/xml/auth_work_authenticator.xml").documentElement.getAttribute("android:accountType"))
+        assertEquals("app.morphe", isolatedXml.getValue("res/xml/authenticator.xml").documentElement.getAttribute("android:accountType"))
+        assertEquals("app.morphe.work", isolatedXml.getValue("res/xml/auth_work_authenticator.xml").documentElement.getAttribute("android:accountType"))
         val syncAdapter = isolatedXml.getValue("res/xml/contact_syncadapter.xml").documentElement
-        assertEquals("app.revanced", syncAdapter.getAttribute("android:accountType"))
+        assertEquals("app.morphe", syncAdapter.getAttribute("android:accountType"))
         assertEquals("com.android.contacts", syncAdapter.getAttribute("android:contentAuthority"))
     }
 
@@ -212,21 +212,21 @@ class ResourceTest {
         assertEquals(136, stock.size)
         val aliases =
             listOf(
-                "app.revanced.android.gms.cast.firstparty.START",
-                "app.revanced.android.gms.cast_mirroring.service.START",
-                "app.revanced.android.gms.cast.remote_display.service.START",
-                "app.revanced.android.gms.common.download.START",
-                "app.revanced.android.gms.fonts.service.START",
-                "app.revanced.android.gms.instantapps.START",
-                "app.revanced.android.mdd.service.START",
+                "app.morphe.android.gms.cast.firstparty.START",
+                "app.morphe.android.gms.cast_mirroring.service.START",
+                "app.morphe.android.gms.cast.remote_display.service.START",
+                "app.morphe.android.gms.common.download.START",
+                "app.morphe.android.gms.fonts.service.START",
+                "app.morphe.android.gms.instantapps.START",
+                "app.morphe.android.mdd.service.START",
             )
         val actions = filter.childElements()
         assertEquals(stock + aliases, actions.map { it.getAttribute("android:name") })
         assertTrue(actions.all { it.tagName == "action" && it.attributes.length == 1 })
         val dummyActions = actions.takeLast(aliases.size).zip(aliases).map { (element, alias) -> Triple(element, "android:name", alias) }
-        val settingsAction = Triple(isolatedXml.getValue(ACCOUNTS).intent(LOGIN), "android:action", "app.revanced.android.gms.settings.ADD_ACCOUNT")
+        val settingsAction = Triple(isolatedXml.getValue(ACCOUNTS).intent(LOGIN), "android:action", "app.morphe.android.gms.settings.ADD_ACCOUNT")
         val register = isolated.component("service", "org.microg.gms.gcm.PushRegisterService").childElements().single().childElements().last()
-        val pushAction = Triple(register, "android:name", "app.revanced.android.c2dm.intent.REGISTER")
+        val pushAction = Triple(register, "android:name", "app.morphe.android.c2dm.intent.REGISTER")
         val client = isolated.component("activity-alias", "org.microg.gms.auth.login.ClientLoginActivity")
         val clientLogin = isolated.attributeRows().filter { it.first === client }
         assertEquals(3, clientLogin.size)
@@ -245,7 +245,7 @@ class ResourceTest {
         assertEquals(since19(65, 66), changed)
         assertEquals(ResourceRows.manifest.count { it.changes } + ResourceRows.xml.count { it.changes }, changed)
         assertEquals(listOf("res/values/strings.xml") to "com.google.android.gms", Original.documents.packageIdFiles to Original.documents.packageId)
-        assertEquals(listOf("res/values/strings.xml") to "app.revanced.android.gms", Isolated.documents.packageIdFiles to Isolated.documents.packageId)
+        assertEquals(listOf("res/values/strings.xml") to "app.morphe.android.gms", Isolated.documents.packageIdFiles to Isolated.documents.packageId)
         assertEquals(listOf("res/values/arrays.xml") to "com.google.android.gms", Original.documents.fakeFiles to Original.documents.fakeItems?.first())
         assertEquals(27, Original.documents.fakeItems?.size)
         assertEquals(Original.documents.fakeFiles to Original.documents.fakeItems, Isolated.documents.fakeFiles to Isolated.documents.fakeItems)
@@ -290,9 +290,9 @@ class ResourceTest {
         val (isolated, resources) = Isolated.documents
         val login = "org.microg.gms.auth.login.LoginActivity"
         val intent = resources.getValue("res/xml/preferences_accounts.xml").elementsNamed("intent").single()
-        assertEquals("app.revanced.android.gms", intent.getAttribute("android:targetPackage"))
+        assertEquals("app.morphe.android.gms", intent.getAttribute("android:targetPackage"))
         assertEquals(login, intent.getAttribute("android:targetClass"))
-        assertEquals("app.revanced.android.gms.settings.ADD_ACCOUNT", intent.getAttribute("android:action"))
+        assertEquals("app.morphe.android.gms.settings.ADD_ACCOUNT", intent.getAttribute("android:action"))
         assertEquals("false", isolated.component("activity", login).getAttribute("android:exported"))
         val alias = isolated.elementsNamed("activity-alias").single { it.getAttribute("android:targetActivity") == login }
         assertEquals("org.microg.gms.auth.login.ClientLoginActivity", alias.getAttribute("android:name"))
@@ -611,8 +611,8 @@ class ResourceTest {
     @Test
     fun `the click paths open the app's own components and preferences_start and preferences_auth stay as they are`() {
         val (_, isolatedXml, _, packageId) = Isolated.documents
-        assertEquals("app.revanced.android.gms", packageId)
-        assertEquals("app.revanced.android.gms", isolatedXml.getValue(ACCOUNTS).intent(LOGIN).getAttribute("android:targetPackage"))
+        assertEquals("app.morphe.android.gms", packageId)
+        assertEquals("app.morphe.android.gms", isolatedXml.getValue(ACCOUNTS).intent(LOGIN).getAttribute("android:targetPackage"))
         listOf(START, AUTH).forEach { path ->
             val before = Original.documents.xml.getValue(path)
             val after = isolatedXml.getValue(path)
@@ -693,13 +693,13 @@ class ResourceTest {
 
     @Test
     fun `a signature_want_fake item already on the own package fails`() {
-        strings.fakeItems = listOf("app.revanced.android.gms") + strings.fakeItems!!.drop(1)
+        strings.fakeItems = listOf("app.morphe.android.gms") + strings.fakeItems!!.drop(1)
         assertResources("row-value", 1, 0) {}
     }
 
     @Test
     fun `a write that changes signature_want_fake fails after the write`() {
-        strings.afterSet = { fakeItems = listOf("app.revanced.android.gms") + fakeItems!!.drop(1) }
+        strings.afterSet = { fakeItems = listOf("app.morphe.android.gms") + fakeItems!!.drop(1) }
         assertResources("row-value", 1, 0, checkedBeforeChanges = false) {}
     }
 
@@ -796,11 +796,11 @@ class ResourceTest {
         const val DUMMY = "org.microg.gms.DummyService"
         const val CAST = "org.microg.gms.cast.CastDeviceControllerService"
         const val OSS = "org.microg.gms.oss.licenses.core.OssLicensesService"
-        const val MAPPED_CAST = "app.revanced.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE"
-        const val MAPPED_OSS = "app.revanced.android.gms.oss.licenses.service.START"
+        const val MAPPED_CAST = "app.morphe.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE"
+        const val MAPPED_OSS = "app.morphe.android.gms.oss.licenses.service.START"
         const val COMMON = "org.microg.gms.common.GmsCommonService"
         const val STOCK_START = "com.google.android.gms.common.service.START"
-        const val MAPPED_START = "app.revanced.android.gms.common.service.START"
+        const val MAPPED_START = "app.morphe.android.gms.common.service.START"
         const val DYNAMIC_RECEIVER = "com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
         val REGISTRATION_PATHS = listOf("authenticator", "auth_work_authenticator", "contact_syncadapter").map { "res/xml/$it.xml" }

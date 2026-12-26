@@ -17,7 +17,7 @@ import java.util.function.Consumer;
  *   tools/audit actions APK
  *   tools/audit changes INPUT OUTPUT                      prints every difference, see {@link Changes}
  *   tools/audit types INPUT OUTPUT                        prints new type problems, see {@link Types}
- *   tools/audit verify INPUT OUTPUT CHANGES MODE [base|full|huawei|alone]      MODE: jvm | manager | manager:&lt;abi&gt;
+ *   tools/audit verify INPUT OUTPUT CHANGES MODE [base|full|huawei|revanced|alone]      MODE: jvm | manager | manager:&lt;abi&gt;
  * </pre>
  *
  * {@code verify} requires exactly the reviewed differences in CHANGES, and checks the archive, the resource table,
@@ -61,7 +61,7 @@ public final class Main {
         if ((args.length == 5 || args.length == 6) && args[0].equals("verify")) {
             PatchProfile profile = PatchProfile.parse(args.length == 5 ? "full" : args[5]);
             if (profile == null) {
-                System.err.println("usage: patch profile is base, full, huawei or alone");
+                System.err.println("usage: patch profile is base, full, huawei, revanced or alone");
                 return 2;
             }
             Mode mode = Mode.parse(args[4]);
@@ -91,7 +91,7 @@ public final class Main {
             Types.added(Path.of(args[1]).toFile(), Path.of(args[2]).toFile()).forEach(System.out::println);
             return 0;
         }
-        System.err.println("usage: tools/audit actions APK | changes INPUT OUTPUT | types INPUT OUTPUT | verify INPUT OUTPUT CHANGES MODE [base|full|huawei|alone]");
+        System.err.println("usage: tools/audit actions APK | changes INPUT OUTPUT | types INPUT OUTPUT | verify INPUT OUTPUT CHANGES MODE [base|full|huawei|revanced|alone]");
         return 2;
     }
 
@@ -132,6 +132,7 @@ public final class Main {
             case BASE -> Changes.withoutAccounts(reviewed);
             case FULL, ALONE -> reviewed;
             case HUAWEI -> Changes.withHuawei(reviewed);
+            case REVANCED -> reviewed.stream().map(line -> line.replace(PatchProfile.FULL.base(), profile.base())).toList();
         };
         Changes.check(expected, sides.changes());
         report.accept("changes: exactly the " + expected.size() + " reviewed lines");

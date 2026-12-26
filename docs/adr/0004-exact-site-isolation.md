@@ -13,7 +13,7 @@ compares whole-method fingerprints; any drift aborts with `MG1 stage=dex` and no
 
 Beyond identity renames the bytecode step applies only these fixed maps, each with frozen input and output tokens:
 
-- **Split site** (ruling resources-5): one `const-string "app.revanced.android.gms"` inserted before
+- **Split site** (ruling resources-5): one `const-string "app.morphe.android.gms"` inserted before
   `GcmInGmsService.updateGroupsWithAccount` instruction 141, because one register feeds both a stock-identity
   consumer (AuthManager, kept) and a self-routing intent (renamed).
 - **Five route deltas** (Decision 16): the Location History and LOCATION_SHARING continuations finish instead of

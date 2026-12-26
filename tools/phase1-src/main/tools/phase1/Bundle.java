@@ -23,6 +23,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
+import java.util.Objects;
 import java.util.Set;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
@@ -31,7 +32,7 @@ import java.util.zip.ZipFile;
 final class Bundle {
     private Bundle() {}
 
-    enum Profile { BASE, FULL, HUAWEI, LOGIN, PLAIN, ALONE }
+    enum Profile { BASE, FULL, HUAWEI, LOGIN, PLAIN, ALONE, REVANCED }
 
     /** Unnamed dependencies execute first, followed by each selected root, in order. */
     record Selection(List<Patch> roots, List<Patch> dependencies) {}
@@ -56,7 +57,8 @@ final class Bundle {
         Patch accounts = named(patches, Pins.ACCOUNTS_NAME, Pins.ACCOUNTS_DESCRIPTION, true);
         Patch huawei = named(patches, Pins.HUAWEI_NAME, Pins.HUAWEI_DESCRIPTION, false);
         Patch theme = named(patches, Pins.THEME_NAME, Pins.THEME_DESCRIPTION, true);
-        checkOption(theme);
+        checkOption(theme, Pins.OPTION_KEY, false, Pins.OPTION_TITLE, Pins.OPTION_DESCRIPTION, null);
+        checkOption(entry, Pins.NAME_KEY, Pins.MORPHE, Pins.NAME_TITLE, Pins.NAME_DESCRIPTION, Pins.NAME_VALUES);
         Mg1.require(entry.getAvailability() != null, "bundle", "metadata");
 
         // A linear chain of unnamed dependencies without declarations of their own.
@@ -79,29 +81,31 @@ final class Bundle {
         }
         List<Patch> roots = switch (profile) {
             case BASE -> List.of(entry, theme);
-            case FULL, LOGIN -> List.of(entry, theme, accounts);
+            case FULL, LOGIN, REVANCED -> List.of(entry, theme, accounts);
             case HUAWEI -> List.of(entry, theme, accounts, huawei);
             case PLAIN -> List.of(entry, accounts);
             // The accounts patch has to leave the app alone here.
             case ALONE -> List.of(theme, huawei, accounts);
         };
         if (profile == Profile.LOGIN) theme.getOptions().set(Pins.OPTION_KEY, true);
+        if (profile == Profile.REVANCED) entry.getOptions().set(Pins.NAME_KEY, Pins.REVANCED);
         return new Selection(roots, profile == Profile.ALONE ? List.of(chain.get(0)) : List.copyOf(chain));
     }
 
-    /** The only option of the bundle: one that is off by default. */
-    private static void checkOption(Patch theme) throws Mg1 {
-        Mg1.require(theme.getOptions().keySet().equals(Set.of(Pins.OPTION_KEY)), "bundle", "metadata");
-        Option<?> option = theme.getOptions().get(Pins.OPTION_KEY);
-        Mg1.require(Boolean.FALSE.equals(option.getDefault()) && Boolean.FALSE.equals(option.getValue()), "bundle", "metadata");
-        Mg1.require(Pins.OPTION_TITLE.equals(option.getTitle()) && Pins.OPTION_DESCRIPTION.equals(option.getDescription()), "bundle", "metadata");
+    /** The only option of the patch, still at its default. */
+    private static void checkOption(Patch patch, String key, Object byDefault, String title, String description, Map<String, String> values) throws Mg1 {
+        Mg1.require(patch.getOptions().keySet().equals(Set.of(key)), "bundle", "metadata");
+        Option<?> option = patch.getOptions().get(key);
+        Mg1.require(byDefault.equals(option.getDefault()) && byDefault.equals(option.getValue()), "bundle", "metadata");
+        Mg1.require(title.equals(option.getTitle()) && description.equals(option.getDescription()), "bundle", "metadata");
+        Mg1.require(Objects.equals(values, option.getValues()), "bundle", "metadata");
     }
 
     private static Patch named(Set<Patch> patches, String name, String description, boolean byDefault) throws Mg1 {
         Patch patch = patches.stream().filter(p -> name.equals(p.getName())).findFirst()
                 .orElseThrow(() -> new Mg1("bundle", "selection", 1, 0));
         Mg1.require(description.equals(patch.getDescription()), "bundle", "metadata");
-        Mg1.require(patch.getDefault() == byDefault && (patch.getOptions().isEmpty() || name.equals(Pins.THEME_NAME)), "bundle", "metadata");
+        Mg1.require(patch.getDefault() == byDefault && (patch.getOptions().isEmpty() || name.equals(Pins.THEME_NAME) || name.equals(Pins.PATCH_NAME)), "bundle", "metadata");
         Mg1.require(patch.getCategory() == null, "bundle", "metadata");
         Mg1.require(patch.getCompatibility() != null && patch.getCompatibility().size() == 1, "bundle", "metadata");
         Mg1.require(compatibilityMatches(patch.getCompatibility().get(0)), "bundle", "metadata");

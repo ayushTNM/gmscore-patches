@@ -1,5 +1,7 @@
 # Use one fixed `app.revanced` namespace
 
+Replaced by [ADR 0013](0013-choice-of-name.md): the user now chooses between two names.
+
 All renamed identities come from one internal `Namespace` object with base `app.revanced` (package
 `app.revanced.android.gms`, account types `app.revanced` and `app.revanced.work`, process `app.revanced.unstable`,
 and the authority, permission, group and tree maps). The source values and expected counts of the supported releases

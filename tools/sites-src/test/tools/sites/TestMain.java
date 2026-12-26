@@ -113,7 +113,7 @@ public final class TestMain {
         negative("duplicate site row", "sites", input, writeRaw(ledger, sites -> duplicated(sites, keep)), routing);
         negative("changed before", "changed", input, edit(ledger, sites -> replaced(sites, keep, with(keep, "before", "org.microg.gms", "org.microg.gms"))), routing);
         negative("changed ordinal", "sites", input, edit(ledger, sites -> replaced(sites, keep, with(keep, "ordinal", "7", null))), routing);
-        negative("wrong rename target", "target", input, edit(ledger, sites -> replaced(sites, rename, with(rename, "after", "app.revanced.wrong", null))), routing);
+        negative("wrong rename target", "target", input, edit(ledger, sites -> replaced(sites, rename, with(rename, "after", "app.morphe.wrong", null))), routing);
         negative("rename turned keep", "counts", input, edit(ledger, sites -> replaced(sites, rename, with(rename, "keep", null, null))), routing);
         negative("wrong derived value", "target", input, edit(ledger, sites -> replaced(sites, observation, with(observation, "after", observation.after() + ".x", null))), routing);
         negative("shifted locator", "missing", input, edit(ledger, sites -> replaced(sites, keep, with(keep, "locator", shift(keep.locator()), null))), routing);
@@ -180,7 +180,7 @@ public final class TestMain {
         negative("split: missing row", "split", input, edit(ledger, sites -> without(sites, split)), routing);
         negative("split: wrong from", "split", input, edit(ledger, sites -> replaced(sites, split, with(split, "locator", "insn/141/from/20", null))), routing);
         negative("split: rename consumer before N", "split", input, edit(ledger, sites -> replaced(sites, split, with(split, "locator", "insn/145/from/21", null))), routing);
-        negative("split: wrong after", "split", input, edit(ledger, sites -> replaced(sites, split, with(split, "after", "app.revanced.wrong", null))), routing);
+        negative("split: wrong after", "split", input, edit(ledger, sites -> replaced(sites, split, with(split, "after", "app.morphe.wrong", null))), routing);
         negative("split: source not kept", "split", input, edit(ledger, sites -> without(sites, source)), routing);
         negative("split: consumers not listed", "split", input, write(ledger), routing.replace("keep=insn/55 rename=insn/141,insn/145", "keep=insn/55 rename=insn/141"));
 
