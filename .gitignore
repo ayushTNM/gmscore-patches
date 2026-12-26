@@ -131,3 +131,6 @@ gradle-app.setting
 # Ignore IDEA files
 .idea/
 local.properties
+
+# Release tools
+node_modules/

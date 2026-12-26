@@ -1,7 +1,13 @@
 package tools.phase1;
 
+import java.io.IOException;
+import java.io.Reader;
+import java.io.UncheckedIOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
+import java.util.Properties;
 
 /** The pinned input, signer and bundle metadata that every phase1 mode checks against. */
 final class Pins {
@@ -62,7 +68,7 @@ final class Pins {
             "manifest-version", "1.0",
             "name", "microG Patches",
             "description", "Use the official microG Services with Morphe YouTube and YouTube Music. Unofficial, not made by microG or Morphe.",
-            "version", "1.0.0-beta.2",
+            "version", version(),
             "source", "https://github.com/ayushTNM/gmscore-patches",
             "author", "ayushTNM",
             "contact", "https://github.com/ayushTNM/gmscore-patches/issues",
@@ -71,6 +77,17 @@ final class Pins {
             "patcher-version", PATCHER_VERSION);
 
     static final String TIMESTAMP = "timestamp";
+
+    /** The version in gradle.properties, which the release workflow sets. tools/phase1 runs in the project root. */
+    private static String version() {
+        Properties properties = new Properties();
+        try (Reader reader = Files.newBufferedReader(Path.of("gradle.properties"))) {
+            properties.load(reader);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+        return properties.getProperty("version");
+    }
 
     /** Entries of the bundle that are not classes. */
     static final List<String> BUNDLE_RESOURCES =

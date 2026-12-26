@@ -1,0 +1,50 @@
+name: Open a PR to main
+
+on:
+  push:
+    branches:
+      - dev
+  workflow_dispatch:
+
+jobs:
+  pull-request:
+    name: Open pull request
+    if: github.ref == 'refs/heads/dev'
+    permissions:
+      contents: read
+      pull-requests: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_TITLE: 'chore: Merge branch `dev` to `main`'
+          PR_BODY: |
+            Merging this publishes a stable release. Use a merge commit, not a squash.
+
+            ## Before merging this PR
+
+            - [ ] The check of the last commit passed for every microG version
+            - [ ] A pre-release of this code was tested on a phone: sign-in, playback in YouTube and YouTube Music, Cloud Messaging list
+        run: |
+          # Nothing to open when both branches hold the same files.
+          main_tree="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .commit.tree.sha)"
+          if [ "$main_tree" = "$(git rev-parse 'HEAD^{tree}')" ]; then
+            echo "No file changes between dev and main."
+            exit 0
+          fi
+
+          # Only one pull request can be open per branch.
+          existing="$(gh pr list --base main --head dev --state open \
+            --json url,isCrossRepository --jq '.[] | select(.isCrossRepository | not) | .url')"
+          if [ -n "$existing" ]; then
+            echo "Pull request already exists: $existing"
+            exit 0
+          fi
+
+          gh pr create --draft --base main --head dev --title "$PR_TITLE" --body "$PR_BODY"
