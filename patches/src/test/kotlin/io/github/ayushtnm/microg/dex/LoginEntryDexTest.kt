@@ -24,12 +24,12 @@ class LoginEntryDexTest {
         val flags: Int,
     )
 
-    private val own = "app.revanced.android.gms"
+    private val own = "app.morphe.android.gms"
     private val alias = "org.microg.gms.auth.login.ClientLoginActivity"
     private val direct = "org.microg.gms.auth.login.LoginActivity"
-    private val ticketAction = "app.revanced.android.gms.auth.login.TICKET"
-    private val settings = "app.revanced.android.gms.settings.ADD_ACCOUNT"
-    private val admitted = "app.revanced.android.gms.auth.login.ADMITTED"
+    private val ticketAction = "app.morphe.android.gms.auth.login.TICKET"
+    private val settings = "app.morphe.android.gms.settings.ADD_ACCOUNT"
+    private val admitted = "app.morphe.android.gms.auth.login.ADMITTED"
     private val packages = mapOf(10_100 to listOf("yt"), 1_010_100 to listOf("helper", "yt"), 10_200 to listOf("other", "helper"), 1000 to listOf("android"))
     private var issued: Ticket? = null
     private var current: Intent? = null

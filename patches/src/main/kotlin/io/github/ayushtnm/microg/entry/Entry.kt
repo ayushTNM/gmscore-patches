@@ -14,6 +14,7 @@ import io.github.ayushtnm.microg.core.Release
 import io.github.ayushtnm.microg.core.Version
 import io.github.ayushtnm.microg.core.addHuaweiDefaults
 import io.github.ayushtnm.microg.core.addServiceAliases
+import io.github.ayushtnm.microg.core.companionName
 import io.github.ayushtnm.microg.core.validateInput
 import io.github.ayushtnm.microg.dex.allowAccounts
 import io.github.ayushtnm.microg.dex.isolateCode
@@ -67,6 +68,7 @@ val microgCompanion =
         compatibleWith(standard)
         availability { installer, _ -> unlessMounted(installer) }
         dependsOn(companion)
+        companionName()
         execute { updateTargetSdk() }
     }
 

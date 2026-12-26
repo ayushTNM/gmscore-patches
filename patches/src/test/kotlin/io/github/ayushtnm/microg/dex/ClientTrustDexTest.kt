@@ -13,8 +13,8 @@ class ClientTrustDexTest {
 
     private class Denied : RuntimeException()
 
-    private val own = "app.revanced.android.gms"
-    private val name = "app.revanced.android.gms.SPOOFED_PACKAGE_NAME"
+    private val own = "app.morphe.android.gms"
+    private val name = "app.morphe.android.gms.SPOOFED_PACKAGE_NAME"
     private val youtube = "com.google.android.youtube"
     private val music = "com.google.android.apps.youtube.music"
     private val apps =
@@ -28,7 +28,7 @@ class ClientTrustDexTest {
             "same.key.empty" to App("mine", emptyMap()),
             "same.key.maps" to App("mine", mapOf(name to "com.google.android.apps.maps")),
             "same.key.gms" to App("mine", mapOf(name to "com.google.android.gms")),
-            "same.key.signature.only" to App("mine", mapOf("app.revanced.android.gms.SPOOFED_PACKAGE_SIGNATURE" to "24bb24c05e47e0aefa68a58a766179d9b613a600")),
+            "same.key.signature.only" to App("mine", mapOf("app.morphe.android.gms.SPOOFED_PACKAGE_SIGNATURE" to "24bb24c05e47e0aefa68a58a766179d9b613a600")),
             youtube to App("google", null),
         )
     private val rejected = apps.keys - setOf("yt", "music") + "missing"

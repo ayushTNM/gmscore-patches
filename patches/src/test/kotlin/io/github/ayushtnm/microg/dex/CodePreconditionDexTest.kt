@@ -442,8 +442,8 @@ class CodePreconditionDexTest {
                 method.implementation != null && Release.SITES.none { it.type == type && it.member == memberKey(method) }
             }.let(::memberKey)
         // A target value already present on the input is a count failure (its before count is zero).
-        val target = BuilderInstruction21c(Opcode.CONST_STRING, 0, ImmutableStringReference("app.revanced"))
-        assertEquals(null, Release.BEFORE_COUNTS[countKey("classes5.dex", "const-string", "app.revanced")])
+        val target = BuilderInstruction21c(Opcode.CONST_STRING, 0, ImmutableStringReference("app.morphe"))
+        assertEquals(null, Release.BEFORE_COUNTS[countKey("classes5.dex", "const-string", "app.morphe")])
         fails(count(0, 1), view.edit(type, member) { it.addInstruction(0, target) })
         // The same literal counts under the logical source DEX of its class.
         val other = Release.CLASS_DEX.entries.first { (_, dex) -> dex == "classes.dex" }.key
