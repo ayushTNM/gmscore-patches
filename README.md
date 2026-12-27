@@ -48,6 +48,8 @@ compare the SHA-256 yourself.
 3. Pick the official microG APK file and patch it. Don't choose an app that is already installed.
 4. Install the result, open it and add your Google account under **Accounts**.
 5. Open Morphe YouTube or YouTube Music and choose the account.
+6. With Morphe Patches 2.8.0 or later, turn on "Spoof video streams" in both apps, or
+   [videos stop after about a minute](#videos-stop-after-about-a-minute).
 
 ### Which package name
 
@@ -64,6 +66,16 @@ YouTube Music again, add your account in the new microG and then uninstall the o
 
 Morphe YouTube warns that this microG isn't signed with Morphe's own key. That is expected, because you signed it
 yourself. Choose to ignore the warning, not to uninstall.
+
+### Videos stop after about a minute
+
+Since version 2.8.0, Morphe Patches let Morphe's own MicroG handle video playback by default. This microG can't do that,
+so the app says "Update MicroG. The installed version does not support stream spoofing". Updating doesn't help. Do this
+in YouTube and in YouTube Music:
+
+1. Open the Morphe settings → **Advanced** → **Spoof video streams**.
+2. Set **Morphe MicroG stream spoofing** to **Disabled**.
+3. Turn on **Spoof video streams** and restart the app.
 
 ### Huawei
 
@@ -100,6 +112,8 @@ We haven't tested this on a phone yet.
 
 ## What doesn't work
 
+- Morphe MicroG stream spoofing. It needs parts that only Morphe's own MicroG may use. Use
+  [Spoof video streams](#videos-stop-after-about-a-minute) instead.
 - Casting. microG tells the apps that Cast is unavailable.
 - Other microG versions. A new one works only after a patch release adds it.
 - The Location History and location sharing screens. They close as soon as they open.
